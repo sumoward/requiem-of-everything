@@ -1,9 +1,11 @@
 import fs from "node:fs";
+import { fileURLToPath } from "node:url";
 import vm from "node:vm";
 
-function loadWindowScript(path) {
+function loadWindowScript(relativePath) {
+  const filePath = fileURLToPath(new URL(`../${relativePath}`, import.meta.url));
   const context = vm.createContext({ window: {} });
-  vm.runInContext(fs.readFileSync(path, "utf8"), context, { filename: path });
+  vm.runInContext(fs.readFileSync(filePath, "utf8"), context, { filename: filePath });
   return context.window;
 }
 
