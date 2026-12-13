@@ -8,6 +8,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 ### Added
 
+- **Expanded Requiem repertoire & composers** — added four major Requiem composers (Michael Haydn, Luigi Cherubini, Gabriel Fauré, Maurice Duruflé) with V2 life arcs and nine canonical Requiem compositions (adding settings by M. Haydn, Cherubini, Schumann, Saint-Saëns, Fauré, Dvořák, Hindemith, Duruflé, and Stravinsky) across V1 (`/legacy/v1/`), V2 (`/`), and all five locales (`en-GB`, `af-ZA`, `es-ES`, `fr-FR`, `pl-PL`).
 - **Light votives from Home** — visitors can light a votive on Home before entering, by clicking or tapping the hall or with the new keyboard-accessible **Light a votive** button, localized in all five languages. Spec: `docs/specs/features/rebuild-v2.md`.
 - **Lexicon connections** — follow a highlighted line to its related term. Connected terms draw closer to the selection while keeping the constellation's 3D depth.
 

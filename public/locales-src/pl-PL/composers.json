@@ -133,7 +133,12 @@
     "biography": "Romantyk o klasycznej duszy. Mendelssohn łączył romantyczną ekspresję z klasyczną przejrzystością i elegancją. Przywrócił muzykę Bacha, założył Konserwatorium w Lipsku i komponował olśniewająco piękne utwory — od promiennej Symfonii włoskiej po eteryczną Uwerturę do Snu nocy letniej, napisaną, gdy miał 17 lat."
   },
   "frederic-chopin": {
-    "biography": "Poeta fortepianu. Chopin komponował niemal wyłącznie na swój instrument, a mimo to osiągnął w tej dziedzinie niezrównaną głębię wyrazu. Jego nokturny, etiudy, preludia i ballady na nowo określiły możliwości fortepianu. Wygnany z Polski i mieszkający w Paryżu, nasycił muzykę słowiańską melancholią i paryską elegancją."
+    "name": "Fryderyk Chopin",
+    "shortName": "Chopin",
+    "birthPlace": "Żelazowa Wola, Księstwo Warszawskie",
+    "nationality": "Polski",
+    "biography": "Poeta fortepianu. Chopin komponował niemal wyłącznie na swój instrument, osiągając w nim niezrównaną głębię wyrazu. Jego nokturny, etiudy, preludia i ballady na nowo określiły możliwości fortepianu. Wygnany z Polski i mieszkający w Paryżu, nasycił muzykę słowiańską melancholią i paryską elegancją.",
+    "wikipediaSlug": "Fryderyk_Chopin"
   },
   "robert-schumann": {
     "name": "Robert Schumann",
@@ -352,12 +357,32 @@
     "nationality": "angielski",
     "biography": "Największy angielski kompozytor operowy od czasów Purcella. Britten odnowił muzykę angielską dziełami o niezwykłej sile dramatycznej i kunszcie technicznym. Od opery Peter Grimes przez Dokręcanie śruby po Requiem wojenne jego twórczość łączyła przystępność z modernistycznym wyrafinowaniem, a Aldeburgh uczyniła ważnym ośrodkiem życia muzycznego."
   },
-  "frederic-chopin": {
-    "name": "Fryderyk Chopin",
-    "shortName": "Chopin",
-    "birthPlace": "Żelazowa Wola, Księstwo Warszawskie",
-    "nationality": "Polski",
-    "biography": "Poeta fortepianu. Chopin komponował niemal wyłącznie na swój instrument, osiągając w nim niezrównaną głębię wyrazu. Jego nokturny, etiudy, preludia i ballady na nowo określiły możliwości fortepianu. Wygnany z Polski i mieszkający w Paryżu, nasycił muzykę słowiańską melancholią i paryską elegancją.",
-    "wikipediaSlug": "Fryderyk_Chopin"
+  "michael-haydn": {
+    "name": "Michael Haydn",
+    "shortName": "M. Haydn",
+    "birthPlace": "Rohrau, Arcyksięstwo Austrii",
+    "nationality": "austriacki",
+    "biography": "Młodszy brat Josepha Haydna i wybitny mistrz austriackiej muzyki sakralnej w Salzburgu. Jego Missa pro defuncto Archiepiscopo Sigismundo (1771) bezpośrednio wpłynęła na Requiem Mozarta dwadzieścia lat później, a zarówno Joseph Haydn, jak i Schubert wysoko cenili jego twórczość liturgiczną."
+  },
+  "luigi-cherubini": {
+    "name": "Luigi Cherubini",
+    "shortName": "Cherubini",
+    "birthPlace": "Florencja, Wielkie Księstwo Toskanii",
+    "nationality": "włoski",
+    "biography": "Urodzony we Włoszech kompozytor, który większość kariery spędził w Paryżu i przez dwadzieścia lat kierował tamtejszym Konserwatorium. Podziwiany przez Beethovena jako największy dramatyczny kompozytor epoki, w późniejszych latach zwrócił się ku surowej, polifonicznej muzyce sakralnej z Requiem c-moll na czele."
+  },
+  "gabriel-faure": {
+    "name": "Gabriel Fauré",
+    "shortName": "Fauré",
+    "birthPlace": "Pamiers, Francja",
+    "nationality": "francuski",
+    "biography": "Kluczowy pomost między francuskim romantyzmem a modernizmem XX wieku; był organistą kościoła La Madeleine i dyrektorem Konserwatorium Paryskiego. Jego świetliste Requiem d-moll przekształciło mszę żałobną w cichą kołysankę wiecznego spoczynku, pomijając groźne Dies Irae."
+  },
+  "maurice-durufle": {
+    "name": "Maurice Duruflé",
+    "shortName": "Duruflé",
+    "birthPlace": "Louviers, Francja",
+    "nationality": "francuski",
+    "biography": "Francuski organista i niezwykle samokrytyczny kompozytor, który opublikował zaledwie czternaście utworów. Przez ponad pół wieku organista kościoła Saint-Étienne-du-Mont w Paryżu, połączył chorał gregoriański z harmonią impresjonistyczną w swoim słynnym Requiem op. 9."
   }
 }

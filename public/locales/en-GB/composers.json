@@ -355,5 +355,33 @@
     "biography": "The greatest English opera composer since Purcell, Britten revitalized English music with works of extraordinary dramatic power and technical mastery. From Peter Grimes to The Turn of the Screw and the War Requiem, his output combined accessibility with modernist sophistication, establishing Aldeburgh as a major centre of musical life.",
     "birthPlace": "Lowestoft, England",
     "nationality": "English"
+  },
+  "michael-haydn": {
+    "name": "Michael Haydn",
+    "shortName": "M. Haydn",
+    "birthPlace": "Rohrau, Archduchy of Austria",
+    "nationality": "Austrian",
+    "biography": "Younger brother of Joseph Haydn and a towering master of Austrian sacred music in Salzburg. His Missa pro defuncto Archiepiscopo Sigismundo (1771) directly shaped Mozart's Requiem twenty years later, and both Joseph Haydn and Schubert revered his liturgical works."
+  },
+  "luigi-cherubini": {
+    "name": "Luigi Cherubini",
+    "shortName": "Cherubini",
+    "birthPlace": "Florence, Grand Duchy of Tuscany",
+    "nationality": "Italian",
+    "biography": "Italian-born composer who spent most of his career in Paris, directing the Conservatoire for twenty years. Admired by Beethoven as the greatest dramatic composer of the age, Cherubini turned in later life to austere, contrapuntal sacred music crowned by his Requiem in C minor."
+  },
+  "gabriel-faure": {
+    "name": "Gabriel Fauré",
+    "shortName": "Fauré",
+    "birthPlace": "Pamiers, France",
+    "nationality": "French",
+    "biography": "A pivotal bridge between French Romanticism and twentieth-century modernism, Fauré served as organist at La Madeleine and director of the Paris Conservatoire. His luminous Requiem in D minor reimagined the Mass for the Dead as a gentle lullaby of eternal rest, omitting the terrifying Dies Irae."
+  },
+  "maurice-durufle": {
+    "name": "Maurice Duruflé",
+    "shortName": "Duruflé",
+    "birthPlace": "Louviers, France",
+    "nationality": "French",
+    "biography": "French organist and hyper-self-critical composer who published only fourteen works. Titular organist at Saint-Étienne-du-Mont in Paris for over half a century, he fused Gregorian plainchant with Impressionist harmony in his beloved Requiem, Op. 9."
   }
 }

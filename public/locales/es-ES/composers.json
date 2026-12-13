@@ -355,5 +355,33 @@
     "biography": "El más grande compositor de ópera inglés desde Purcell, Britten revitalizó la música inglesa con obras de extraordinario poder dramático y maestría técnica. Desde Peter Grimes hasta La vuelta de tuerca y el Réquiem de guerra, su producción combinó la accesibilidad con la sofisticación modernista, estableciendo Aldeburgh como un importante centro de la vida musical.",
     "birthPlace": "Lowestoft, Inglaterra",
     "nationality": "Inglés"
+  },
+  "michael-haydn": {
+    "name": "Michael Haydn",
+    "shortName": "M. Haydn",
+    "birthPlace": "Rohrau, Archiducado de Austria",
+    "nationality": "Austriaco",
+    "biography": "Hermano menor de Joseph Haydn y gran maestro de la música sacra austriaca en Salzburgo. Su Missa pro defuncto Archiepiscopo Sigismundo (1771) influyó directamente en el Réquiem de Mozart veinte años después, y tanto Joseph Haydn como Schubert veneraban sus obras litúrgicas."
+  },
+  "luigi-cherubini": {
+    "name": "Luigi Cherubini",
+    "shortName": "Cherubini",
+    "birthPlace": "Florencia, Gran Ducado de Toscana",
+    "nationality": "Italiano",
+    "biography": "Compositor nacido en Italia que desarrolló casi toda su carrera en París y dirigió el Conservatorio durante veinte años. Admirado por Beethoven como el mayor compositor dramático de su época, en su madurez se volcó en una música sacra austera y contrapuntística coronada por su Réquiem en do menor."
+  },
+  "gabriel-faure": {
+    "name": "Gabriel Fauré",
+    "shortName": "Fauré",
+    "birthPlace": "Pamiers, Francia",
+    "nationality": "Francés",
+    "biography": "Puente esencial entre el Romanticismo francés y el modernismo del siglo XX, Fauré fue organista de La Madeleine y director del Conservatorio de París. Su luminoso Réquiem en re menor reimaginó la Misa de Difuntos como una serena nana del descanso eterno, omitiendo el aterrador Dies Irae."
+  },
+  "maurice-durufle": {
+    "name": "Maurice Duruflé",
+    "shortName": "Duruflé",
+    "birthPlace": "Louviers, Francia",
+    "nationality": "Francés",
+    "biography": "Organista francés y compositor sumamente autocrítico que publicó solo catorce obras. Organista titular de Saint-Étienne-du-Mont en París durante más de medio siglo, fundió el canto gregoriano con la armonía impresionista en su célebre Réquiem, Op. 9."
   }
 }

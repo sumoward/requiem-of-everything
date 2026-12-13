@@ -355,5 +355,33 @@
     "biography": "Le plus grand compositeur d'opéra anglais depuis Purcell, Britten revitalisa la musique anglaise avec des œuvres d'une puissance dramatique et d'une maîtrise technique extraordinaires. De Peter Grimes au Tour d'écrou et au War Requiem, sa production allia accessibilité et sophistication moderniste, faisant d'Aldeburgh un centre majeur de la vie musicale.",
     "birthPlace": "Lowestoft, Angleterre",
     "nationality": "Anglais"
+  },
+  "michael-haydn": {
+    "name": "Michael Haydn",
+    "shortName": "M. Haydn",
+    "birthPlace": "Rohrau, archiduché d’Autriche",
+    "nationality": "Autrichien",
+    "biography": "Frère cadet de Joseph Haydn et grand maître de la musique sacrée autrichienne à Salzbourg. Sa Missa pro defuncto Archiepiscopo Sigismundo (1771) a directement inspiré le Requiem de Mozart vingt ans plus tard, et Joseph Haydn comme Schubert admiraient ses œuvres liturgiques."
+  },
+  "luigi-cherubini": {
+    "name": "Luigi Cherubini",
+    "shortName": "Cherubini",
+    "birthPlace": "Florence, grand-duché de Toscane",
+    "nationality": "Italien",
+    "biography": "Compositeur né en Italie qui mena l’essentiel de sa carrière à Paris et dirigea le Conservatoire pendant vingt ans. Admiré par Beethoven comme le plus grand compositeur dramatique de son temps, il se consacra plus tard à une musique sacrée austère et contrapuntique couronnée par son Requiem en ut mineur."
+  },
+  "gabriel-faure": {
+    "name": "Gabriel Fauré",
+    "shortName": "Fauré",
+    "birthPlace": "Pamiers, France",
+    "nationality": "Français",
+    "biography": "Passerelle décisive entre le romantisme français et la modernité du XXe siècle, Fauré fut organiste de la Madeleine et directeur du Conservatoire de Paris. Son lumineux Requiem en ré mineur réinvente la messe des morts en berceuse de repos éternel, écartant le redoutable Dies Irae."
+  },
+  "maurice-durufle": {
+    "name": "Maurice Duruflé",
+    "shortName": "Duruflé",
+    "birthPlace": "Louviers, France",
+    "nationality": "Français",
+    "biography": "Organiste français et compositeur d’une extrême exigence qui ne publia que quatorze œuvres. Titulaire de l’orgue de Saint-Étienne-du-Mont à Paris pendant plus d’un demi-siècle, il unit le plain-chant grégorien à l’harmonie impressionniste dans son célèbre Requiem, op. 9."
   }
 }

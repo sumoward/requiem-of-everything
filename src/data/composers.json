@@ -179,34 +179,30 @@
     ]
   },
   {
-    "id": "johann-sebastian-bach",
-    "name": "Johann Sebastian Bach",
-    "shortName": "J.S. Bach",
+    "id": "domenico-scarlatti",
+    "name": "Domenico Scarlatti",
+    "shortName": "D. Scarlatti",
     "birthYear": 1685,
-    "deathYear": 1750,
-    "birthPlace": "Eisenach, Saxe-Eisenach",
-    "nationality": "German",
+    "deathYear": 1757,
+    "birthPlace": "Naples, Italy",
+    "nationality": "Italian",
     "era": "baroque",
-    "biography": "Often regarded as the greatest composer who ever lived. Bach brought Baroque counterpoint to its supreme height, creating works of unmatched intellectual depth and emotional power. From the monumental Mass in B minor to the intimate Cello Suites, his music encompasses virtually every genre of his era except opera.",
-    "portraitUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Johann_Sebastian_Bach.jpg?width=220",
-    "wikipediaSlug": "Johann_Sebastian_Bach",
+    "biography": "A virtuoso harpsichordist who spent much of his career at the Spanish and Portuguese courts, Scarlatti composed over 550 keyboard sonatas that explored radical new techniques. His single-movement sonatas, with their hand-crossing passages, rapid repetitions, and Iberian folk influences, expanded the expressive and technical possibilities of keyboard music.",
+    "portraitUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Domenico_Scarlatti_(1738).jpg?width=220",
+    "wikipediaSlug": "Domenico_Scarlatti",
     "compositionIds": [
-      "bach-well-tempered-clavier-1",
-      "bach-brandenburg-concertos",
-      "bach-mass-in-b-minor",
-      "bach-st-matthew-passion",
-      "bach-goldberg-variations",
-      "bach-cello-suites",
-      "bach-toccata-fugue-d-minor"
+      "scarlatti-d-keyboard-sonata-k141",
+      "scarlatti-d-keyboard-sonata-k27",
+      "scarlatti-d-keyboard-sonata-k380",
+      "scarlatti-d-stabat-mater",
+      "scarlatti-d-keyboard-sonata-k466"
     ],
     "tags": [
-      "german",
-      "counterpoint",
-      "fugue",
-      "organ",
-      "keyboard",
+      "italian",
+      "harpsichord",
       "baroque",
-      "sacred"
+      "sonata",
+      "virtuoso"
     ]
   },
   {
@@ -236,30 +232,34 @@
     ]
   },
   {
-    "id": "domenico-scarlatti",
-    "name": "Domenico Scarlatti",
-    "shortName": "D. Scarlatti",
+    "id": "johann-sebastian-bach",
+    "name": "Johann Sebastian Bach",
+    "shortName": "J.S. Bach",
     "birthYear": 1685,
-    "deathYear": 1757,
-    "birthPlace": "Naples, Italy",
-    "nationality": "Italian",
+    "deathYear": 1750,
+    "birthPlace": "Eisenach, Saxe-Eisenach",
+    "nationality": "German",
     "era": "baroque",
-    "biography": "A virtuoso harpsichordist who spent much of his career at the Spanish and Portuguese courts, Scarlatti composed over 550 keyboard sonatas that explored radical new techniques. His single-movement sonatas, with their hand-crossing passages, rapid repetitions, and Iberian folk influences, expanded the expressive and technical possibilities of keyboard music.",
-    "portraitUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Domenico_Scarlatti_(1738).jpg?width=220",
-    "wikipediaSlug": "Domenico_Scarlatti",
+    "biography": "Often regarded as the greatest composer who ever lived. Bach brought Baroque counterpoint to its supreme height, creating works of unmatched intellectual depth and emotional power. From the monumental Mass in B minor to the intimate Cello Suites, his music encompasses virtually every genre of his era except opera.",
+    "portraitUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Johann_Sebastian_Bach.jpg?width=220",
+    "wikipediaSlug": "Johann_Sebastian_Bach",
     "compositionIds": [
-      "scarlatti-d-keyboard-sonata-k141",
-      "scarlatti-d-keyboard-sonata-k27",
-      "scarlatti-d-keyboard-sonata-k380",
-      "scarlatti-d-stabat-mater",
-      "scarlatti-d-keyboard-sonata-k466"
+      "bach-well-tempered-clavier-1",
+      "bach-brandenburg-concertos",
+      "bach-mass-in-b-minor",
+      "bach-st-matthew-passion",
+      "bach-goldberg-variations",
+      "bach-cello-suites",
+      "bach-toccata-fugue-d-minor"
     ],
     "tags": [
-      "italian",
-      "harpsichord",
+      "german",
+      "counterpoint",
+      "fugue",
+      "organ",
+      "keyboard",
       "baroque",
-      "sonata",
-      "virtuoso"
+      "sacred"
     ]
   },
   {
@@ -317,6 +317,29 @@
     ]
   },
   {
+    "id": "michael-haydn",
+    "name": "Michael Haydn",
+    "shortName": "M. Haydn",
+    "birthYear": 1737,
+    "deathYear": 1806,
+    "birthPlace": "Rohrau, Archduchy of Austria",
+    "nationality": "Austrian",
+    "era": "classical",
+    "biography": "Younger brother of Joseph Haydn and a towering master of Austrian sacred music in Salzburg. His Missa pro defuncto Archiepiscopo Sigismundo (1771) directly shaped Mozart's Requiem twenty years later, and both Joseph Haydn and Schubert revered his liturgical works.",
+    "wikipediaSlug": "Michael_Haydn",
+    "compositionIds": [
+      "michael-haydn-requiem"
+    ],
+    "tags": [
+      "austrian",
+      "classical",
+      "sacred",
+      "requiem",
+      "salzburg",
+      "choral"
+    ]
+  },
+  {
     "id": "wolfgang-amadeus-mozart",
     "name": "Wolfgang Amadeus Mozart",
     "shortName": "Mozart",
@@ -343,6 +366,32 @@
       "concerto",
       "classical",
       "prodigy"
+    ]
+  },
+  {
+    "id": "luigi-cherubini",
+    "name": "Luigi Cherubini",
+    "shortName": "Cherubini",
+    "birthYear": 1760,
+    "deathYear": 1842,
+    "birthPlace": "Florence, Grand Duchy of Tuscany",
+    "nationality": "Italian",
+    "era": "classical",
+    "secondaryEras": [
+      "early-romantic"
+    ],
+    "biography": "Italian-born composer who spent most of his career in Paris, directing the Conservatoire for twenty years. Admired by Beethoven as the greatest dramatic composer of the age, Cherubini turned in later life to austere, contrapuntal sacred music crowned by his Requiem in C minor.",
+    "wikipediaSlug": "Luigi_Cherubini",
+    "compositionIds": [
+      "cherubini-requiem-c-minor"
+    ],
+    "tags": [
+      "italian",
+      "classical",
+      "opera",
+      "sacred",
+      "requiem",
+      "paris"
     ]
   },
   {
@@ -552,7 +601,8 @@
     "wikipediaSlug": "Robert_Schumann",
     "compositionIds": [
       "schumann-dichterliebe",
-      "schumann-piano-concerto"
+      "schumann-piano-concerto",
+      "schumann-requiem"
     ],
     "tags": [
       "german",
@@ -593,32 +643,6 @@
     ]
   },
   {
-    "id": "richard-wagner",
-    "name": "Richard Wagner",
-    "shortName": "Wagner",
-    "birthYear": 1813,
-    "deathYear": 1883,
-    "birthPlace": "Leipzig, Kingdom of Saxony",
-    "nationality": "German",
-    "era": "late-romantic",
-    "biography": "The most revolutionary and controversial figure in 19th-century music. Wagner's concept of the Gesamtkunstwerk — the 'total work of art' — fused music, drama, poetry, and visual spectacle into the monumental music dramas of the Ring cycle and Tristan und Isolde. His chromatic harmony pushed tonality to its breaking point.",
-    "portraitUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/RichardWagner.jpg?width=220",
-    "wikipediaSlug": "Richard_Wagner",
-    "compositionIds": [
-      "wagner-ring-cycle",
-      "wagner-tristan-und-isolde",
-      "wagner-die-meistersinger"
-    ],
-    "tags": [
-      "german",
-      "opera",
-      "music-drama",
-      "leitmotif",
-      "late-romantic",
-      "controversial"
-    ]
-  },
-  {
     "id": "giuseppe-verdi",
     "name": "Giuseppe Verdi",
     "shortName": "Verdi",
@@ -642,6 +666,32 @@
       "nationalism",
       "late-romantic",
       "drama"
+    ]
+  },
+  {
+    "id": "richard-wagner",
+    "name": "Richard Wagner",
+    "shortName": "Wagner",
+    "birthYear": 1813,
+    "deathYear": 1883,
+    "birthPlace": "Leipzig, Kingdom of Saxony",
+    "nationality": "German",
+    "era": "late-romantic",
+    "biography": "The most revolutionary and controversial figure in 19th-century music. Wagner's concept of the Gesamtkunstwerk — the 'total work of art' — fused music, drama, poetry, and visual spectacle into the monumental music dramas of the Ring cycle and Tristan und Isolde. His chromatic harmony pushed tonality to its breaking point.",
+    "portraitUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/RichardWagner.jpg?width=220",
+    "wikipediaSlug": "Richard_Wagner",
+    "compositionIds": [
+      "wagner-ring-cycle",
+      "wagner-tristan-und-isolde",
+      "wagner-die-meistersinger"
+    ],
+    "tags": [
+      "german",
+      "opera",
+      "music-drama",
+      "leitmotif",
+      "late-romantic",
+      "controversial"
     ]
   },
   {
@@ -697,32 +747,6 @@
     ]
   },
   {
-    "id": "johannes-brahms",
-    "name": "Johannes Brahms",
-    "shortName": "Brahms",
-    "birthYear": 1833,
-    "deathYear": 1897,
-    "birthPlace": "Hamburg, German Confederation",
-    "nationality": "German",
-    "era": "late-romantic",
-    "biography": "The great conservative-progressive. Brahms stood against the 'New Music' of Wagner and Liszt, championing Classical forms — but filled them with such harmonic richness, rhythmic complexity, and emotional depth that he expanded them from within. His four symphonies, the German Requiem, and his chamber music are cornerstones of the repertoire.",
-    "portraitUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/JohannesBrahms.jpg?width=220",
-    "wikipediaSlug": "Johannes_Brahms",
-    "compositionIds": [
-      "brahms-symphony-4",
-      "brahms-german-requiem",
-      "brahms-violin-concerto",
-      "brahms-piano-concerto-2"
-    ],
-    "tags": [
-      "german",
-      "symphony",
-      "chamber-music",
-      "conservative",
-      "late-romantic"
-    ]
-  },
-  {
     "id": "alexander-borodin",
     "name": "Alexander Borodin",
     "shortName": "Borodin",
@@ -749,6 +773,32 @@
     ]
   },
   {
+    "id": "johannes-brahms",
+    "name": "Johannes Brahms",
+    "shortName": "Brahms",
+    "birthYear": 1833,
+    "deathYear": 1897,
+    "birthPlace": "Hamburg, German Confederation",
+    "nationality": "German",
+    "era": "late-romantic",
+    "biography": "The great conservative-progressive. Brahms stood against the 'New Music' of Wagner and Liszt, championing Classical forms — but filled them with such harmonic richness, rhythmic complexity, and emotional depth that he expanded them from within. His four symphonies, the German Requiem, and his chamber music are cornerstones of the repertoire.",
+    "portraitUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/JohannesBrahms.jpg?width=220",
+    "wikipediaSlug": "Johannes_Brahms",
+    "compositionIds": [
+      "brahms-symphony-4",
+      "brahms-german-requiem",
+      "brahms-violin-concerto",
+      "brahms-piano-concerto-2"
+    ],
+    "tags": [
+      "german",
+      "symphony",
+      "chamber-music",
+      "conservative",
+      "late-romantic"
+    ]
+  },
+  {
     "id": "camille-saint-saens",
     "name": "Camille Saint-Saëns",
     "shortName": "Saint-Saëns",
@@ -765,7 +815,8 @@
       "saint-saens-carnival-animals",
       "saint-saens-piano-concerto-2",
       "saint-saens-danse-macabre",
-      "saint-saens-introduction-rondo"
+      "saint-saens-introduction-rondo",
+      "saint-saens-requiem"
     ],
     "tags": [
       "french",
@@ -843,7 +894,8 @@
     "wikipediaSlug": "Antonín_Dvořák",
     "compositionIds": [
       "dvorak-symphony-9",
-      "dvorak-cello-concerto"
+      "dvorak-cello-concerto",
+      "dvorak-requiem"
     ],
     "tags": [
       "czech",
@@ -904,6 +956,33 @@
       "opera",
       "nationalist",
       "romantic"
+    ]
+  },
+  {
+    "id": "gabriel-faure",
+    "name": "Gabriel Fauré",
+    "shortName": "Fauré",
+    "birthYear": 1845,
+    "deathYear": 1924,
+    "birthPlace": "Pamiers, France",
+    "nationality": "French",
+    "era": "late-romantic",
+    "secondaryEras": [
+      "modern"
+    ],
+    "biography": "A pivotal bridge between French Romanticism and twentieth-century modernism, Fauré served as organist at La Madeleine and director of the Paris Conservatoire. His luminous Requiem in D minor reimagined the Mass for the Dead as a gentle lullaby of eternal rest, omitting the terrifying Dies Irae.",
+    "wikipediaSlug": "Gabriel_Fauré",
+    "compositionIds": [
+      "faure-requiem"
+    ],
+    "tags": [
+      "french",
+      "late-romantic",
+      "requiem",
+      "sacred",
+      "choral",
+      "chamber-music",
+      "piano"
     ]
   },
   {
@@ -1221,7 +1300,8 @@
       "stravinsky-rite-of-spring",
       "stravinsky-firebird",
       "stravinsky-petrushka",
-      "stravinsky-symphony-of-psalms"
+      "stravinsky-symphony-of-psalms",
+      "stravinsky-requiem-canticles"
     ],
     "tags": [
       "russian",
@@ -1274,7 +1354,8 @@
       "hindemith-mathis-der-maler",
       "hindemith-symphonic-metamorphosis",
       "hindemith-trauermusik",
-      "hindemith-ludus-tonalis"
+      "hindemith-ludus-tonalis",
+      "hindemith-lilacs-requiem"
     ],
     "tags": [
       "german",
@@ -1309,6 +1390,30 @@
       "modern",
       "ballet",
       "copland"
+    ]
+  },
+  {
+    "id": "maurice-durufle",
+    "name": "Maurice Duruflé",
+    "shortName": "Duruflé",
+    "birthYear": 1902,
+    "deathYear": 1986,
+    "birthPlace": "Louviers, France",
+    "nationality": "French",
+    "era": "modern",
+    "biography": "French organist and hyper-self-critical composer who published only fourteen works. Titular organist at Saint-Étienne-du-Mont in Paris for over half a century, he fused Gregorian plainchant with Impressionist harmony in his beloved Requiem, Op. 9.",
+    "wikipediaSlug": "Maurice_Duruflé",
+    "compositionIds": [
+      "durufle-requiem"
+    ],
+    "tags": [
+      "french",
+      "modern",
+      "organ",
+      "sacred",
+      "requiem",
+      "gregorian",
+      "choral"
     ]
   },
   {
