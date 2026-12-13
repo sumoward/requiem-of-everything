@@ -355,5 +355,33 @@
     "biography": "Die grootste Engelse operakomponis sedert Purcell. Britten het Engelse musiek laat herleef met werke van buitengewone dramatiese krag en tegniese meesterskap. Van Peter Grimes tot The Turn of the Screw en die War Requiem het sy oeuvre toeganklikheid met modernistiese sofistikasie gekombineer en Aldeburgh as 'n belangrike sentrum van die musieklewe gevestig.",
     "birthPlace": "Lowestoft, Engeland",
     "nationality": "Engels"
+  },
+  "michael-haydn": {
+    "name": "Michael Haydn",
+    "shortName": "M. Haydn",
+    "birthPlace": "Rohrau, Aartshertogdom Oostenryk",
+    "nationality": "Oostenryks",
+    "biography": "Jonger broer van Joseph Haydn en 'n groot meester van Oostenrykse gewyde musiek in Salzburg. Sy Missa pro defuncto Archiepiscopo Sigismundo (1771) het Mozart se Requiem twintig jaar later regstreeks beïnvloed, en sowel Joseph Haydn as Schubert het sy liturgiese werke hoog aangeslaan."
+  },
+  "luigi-cherubini": {
+    "name": "Luigi Cherubini",
+    "shortName": "Cherubini",
+    "birthPlace": "Florence, Groothertogdom Toskane",
+    "nationality": "Italiaans",
+    "biography": "Italiaans-gebore komponis wat die grootste deel van sy loopbaan in Parys deurgebring het en die Konservatorium twintig jaar lank gelei het. Deur Beethoven bewonder as die grootste dramatiese komponis van sy tyd, het Cherubini later op streng, kontrapuntiese gewyde musiek gefokus met sy Requiem in C-mineur as kroonwerk."
+  },
+  "gabriel-faure": {
+    "name": "Gabriel Fauré",
+    "shortName": "Fauré",
+    "birthPlace": "Pamiers, Frankryk",
+    "nationality": "Frans",
+    "biography": "Fauré vorm 'n sleutelbrug tussen die Franse Romantiek en twintigste-eeuse modernisme, as orrelis by La Madeleine en direkteur van die Paryse Konservatorium. Sy liggewende Requiem in D-mineur het die Dodemis herverbeel as 'n sagte wiegelied van ewige rus en die skrikwekkende Dies Irae weggelaat."
+  },
+  "maurice-durufle": {
+    "name": "Maurice Duruflé",
+    "shortName": "Duruflé",
+    "birthPlace": "Louviers, Frankryk",
+    "nationality": "Frans",
+    "biography": "Franse orrelis en uiters selfkritiese komponis wat slegs veertien werke gepubliseer het. As hooforrelis by Saint-Étienne-du-Mont in Parys vir meer as 'n halfeeu, het hy Gregoriaanse sang met Impressionistiese harmonie saamgesmelt in sy geliefde Requiem, Op. 9."
   }
 }

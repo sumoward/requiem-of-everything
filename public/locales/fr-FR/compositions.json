@@ -1060,5 +1060,59 @@
     "description": "Une déclaration anti-guerre monumentale entremêlant la messe de Requiem en latin et la poésie de guerre de Wilfred Owen. Composé pour la consécration de la cathédrale de Coventry reconstruite, détruite pendant le Blitz.",
     "instrumentation": "Soprano, ténor, baryton solistes, chœur, chœur de garçons, orchestre, orchestre de chambre",
     "significance": "L'une des déclarations musicales les plus puissantes contre la guerre."
+  },
+  "michael-haydn-requiem": {
+    "title": "Messe des morts pour l’archevêque Sigismond (Requiem en ut mineur)",
+    "instrumentation": "Solistes, chœur, orchestre",
+    "description": "Composée en deux semaines pour les funérailles de l’archevêque Sigismund von Schrattenbach à Salzbourg. Leopold et le jeune Wolfgang Mozart, alors âgé de quinze ans, jouèrent lors de sa création, et Mozart en reprit la structure, le contrepoint choral et l’atmosphère initiale pour son propre Requiem en 1791.",
+    "significance": "Le modèle musical direct du Requiem de Mozart et un sommet de l’écriture liturgique classique."
+  },
+  "cherubini-requiem-c-minor": {
+    "title": "Requiem en ut mineur",
+    "instrumentation": "Chœur, orchestre",
+    "description": "Écrit pour l’anniversaire de l’exécution de Louis XVI, le Requiem de Cherubini se passe entièrement de solistes vocaux, misant sur des textures chorales austères, des cuivres solennels et un unique coup de tam-tam saisissant dans le Dies Irae. Beethoven déclara qu’il serait son seul modèle s’il écrivait un Requiem.",
+    "significance": "Salué par Beethoven, Schumann et Brahms comme le plus beau Requiem après celui de Mozart."
+  },
+  "schumann-requiem": {
+    "title": "Requiem en ré bémol majeur",
+    "instrumentation": "Solistes, chœur, orchestre",
+    "description": "Composé à Düsseldorf deux ans avant l’effondrement mental de Schumann, ce Requiem latin tardif mêle un contrepoint hérité de Bach à un lyrisme romantique chaleureux. Schumann aurait confié à Clara qu’il l’écrivait pour lui-même.",
+    "significance": "Une œuvre sacrée tardive profondément intime, entre retenue classique et introspection romantique."
+  },
+  "saint-saens-requiem": {
+    "title": "Requiem",
+    "instrumentation": "Solistes, chœur, orchestre, grand orgue",
+    "description": "Écrit en huit jours seulement pour honorer le legs de son ami et mécène Albert Libon, le Requiem de Saint-Saëns associe les fanfares dramatiques de cuivres du Dies Irae à une écriture lumineuse pour harpe, orgue et chœur pensée pour les cathédrales françaises.",
+    "significance": "Un jalon majeur de la tradition française du Requiem entre Berlioz et Fauré."
+  },
+  "faure-requiem": {
+    "title": "Requiem en ré mineur",
+    "instrumentation": "Soprano, baryton, chœur, orchestre, orgue",
+    "description": "Fauré rompit avec la tradition apocalyptique de Berlioz et Verdi en écartant la séquence du Dies Irae — ne gardant que le tendre Pie Jesu — et en achevant l’œuvre sur le radieux In Paradisum. Il le décrivait comme « une berceuse de la mort », privilégiant la paix et la consolation sur le jugement.",
+    "significance": "L’une des œuvres chorales les plus aimées de tous les temps, redéfinissant le Requiem par la sérénité et l’espérance."
+  },
+  "dvorak-requiem": {
+    "title": "Requiem",
+    "instrumentation": "Solistes, chœur, orchestre",
+    "description": "Commandé pour le Festival triennal de musique de Birmingham, le monumental Requiem de Dvořák est unifié de bout en bout par un motif chromatique obsédant de quatre notes évoquant la mortalité. Sans être lié à un deuil précis, il traduit sa profonde foi catholique avec une ampleur symphonique.",
+    "significance": "Un grandiose Requiem symphonique postromantique unifié par un motif cyclique récurrent."
+  },
+  "hindemith-lilacs-requiem": {
+    "title": "Quand les lilas derniers dans la cour fleurissaient : Requiem pour ceux que nous aimons",
+    "instrumentation": "Mezzo-soprano, baryton, chœur, orchestre",
+    "description": "Commandé par Robert Shaw après la mort de Franklin D. Roosevelt, ce Requiem américain profane met en musique l’élégie de Walt Whitman sur Abraham Lincoln. Dédié aux victimes de la Seconde Guerre mondiale, il allie maîtrise contrapuntique et recueillement civique.",
+    "significance": "Un jalon du Requiem non liturgique du XXe siècle unissant la poésie de Whitman à la polyphonie allemande."
+  },
+  "durufle-requiem": {
+    "title": "Requiem",
+    "instrumentation": "Mezzo-soprano, baryton, chœur, orgue (ou orchestre)",
+    "description": "Chaque mouvement du Requiem de Duruflé est directement tissé à partir des chants grégoriens médiévaux de la Missa pro defunctis romaine, harmonisés avec de riches couleurs modales impressionnistes. Fidèle au plan liturgique de Fauré, il omet le Dies Irae et s’achève dans la paix lumineuse de l’In Paradisum.",
+    "significance": "La fusion suprême au XXe siècle du plain-chant grégorien et de l’harmonie française moderne."
+  },
+  "stravinsky-requiem-canticles": {
+    "title": "Requiem Canticles",
+    "instrumentation": "Contralto, basse, chœur, orchestre",
+    "description": "La dernière grande œuvre de Stravinsky condense des extraits de la messe latine des morts en quinze minutes ciselées grâce au sérialisme dodécaphonique. Jouée lors de ses propres funérailles à Venise, sa partition aux cloches rituelles et au Libera me psalmodié paraît à la fois archaïque et austère.",
+    "significance": "Un chef-d’œuvre sériel tardif d’une rare densité, souvent qualifié de « Requiem de poche »."
   }
 }

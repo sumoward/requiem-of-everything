@@ -317,5 +317,29 @@ window.ROE_LIVES = {
     event(1939,'world-war-2','War shapes his move back to England'),
     peer(1960,'dmitri-shostakovich','The composers become friends and visit each other'),
     peer(1945,'aaron-copland','Copland and Britten share music and a friendship')
+  ]),
+  'michael-haydn': life('michael-haydn', [
+    [1750,.12,.18],[1757,.35,.38,'Becomes Kapellmeister in Grosswardein'],[1763,.62,.58,'Appointed court composer in Salzburg'],[1771,.92,.78,'Writes the Schrattenbach Requiem in C minor'],[1782,.85,.82,'Succeeds Mozart as Salzburg cathedral organist'],[1798,.72,.85,'Revered across Austria for his sacred music'],[1806,.18,.82,'Dies in Salzburg, honoured for his church music']
+  ], [
+    peer(1771,'wolfgang-amadeus-mozart','Mozart plays in his Requiem, later modelling K. 626 on it'),
+    peer(1782,'joseph-haydn','His older brother Joseph champions his church music')
+  ]),
+  'luigi-cherubini': life('luigi-cherubini', [
+    [1773,.12,.18],[1788,.48,.5,'Settles in Paris and shapes French opera'],[1797,.82,.78,'Médée premieres to acclaim in Paris'],[1805,.72,.82,'Visits Vienna; Beethoven admires his works'],[1816,1,.9,'Requiem in C minor premieres at Saint-Denis'],[1822,.75,.94,'Becomes director of the Paris Conservatoire'],[1836,.55,.9,'Completes his second Requiem for male voices'],[1842,.15,.86,'Dies in Paris at 81']
+  ], [
+    event(1789,'french-revolution','Lives and composes through revolutionary Paris'),
+    peer(1805,'ludwig-van-beethoven','Beethoven praises him as the finest dramatic composer'),
+    peer(1830,'hector-berlioz','Clashes with the young Berlioz at the Conservatoire')
+  ]),
+  'gabriel-faure': life('gabriel-faure', [
+    [1858,.12,.2],[1865,.35,.35,'Studies with Saint-Saëns at the École Niedermeyer'],[1877,.62,.58,'Becomes choirmaster at La Madeleine in Paris'],[1888,.92,.78,'First version of the Requiem heard at La Madeleine'],[1896,.88,.85,'Chief organist at La Madeleine; teaches Ravel'],[1905,.8,.95,'Appointed director of the Paris Conservatoire'],[1920,.55,.92,'Retires as deafness deepens; writes late chamber music'],[1924,.15,.95,'Dies in Paris; his Requiem is played at his funeral']
+  ], [
+    peer(1865,'camille-saint-saens','Saint-Saëns mentors him and champions his early works'),
+    peer(1898,'maurice-ravel','Teaches Ravel composition at the Paris Conservatoire')
+  ]),
+  'maurice-durufle': life('maurice-durufle', [
+    [1914,.12,.18],[1920,.35,.35,'Enters the Paris Conservatoire, studying with Dukas'],[1930,.65,.62,'Appointed titular organist at Saint-Étienne-du-Mont'],[1943,.75,.74,'Becomes professor of harmony at the Conservatoire'],[1947,1,.9,'Completes his Requiem built on Gregorian plainchant'],[1960,.62,.88,'Composes the Quatre Motets on Gregorian themes'],[1975,.2,.85,'A car crash ends his performing career'],[1986,.1,.84,'Dies near Paris, leaving a small, perfected catalogue']
+  ], [
+    peer(1920,'gabriel-faure','Inherits Fauré’s luminous, non-theatrical Requiem ideal')
   ])
 };

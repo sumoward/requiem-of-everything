@@ -1060,5 +1060,59 @@
     "description": "'n Monumentale anti-oorlogsverklaring wat die Latynse Requiem-mis met Wilfred Owen se oorlogspoësie deurvleg. Gekomponeer vir die inwyding van die herbouде Coventry-katedraal, wat in die Blitz vernietig is.",
     "instrumentation": "Sopraan-, tenoor-, baritonsoliste, koor, seunekoor, orkes, kamerorkes",
     "significance": "Een van die kragtigste musikale verklarings teen oorlog."
+  },
+  "michael-haydn-requiem": {
+    "title": "Requiem in C-mineur (Schrattenbach-Requiem)",
+    "instrumentation": "Soliste, koor, orkes",
+    "description": "In twee weke gekomponeer vir die begrafnis van aartsbiskop Sigismund von Schrattenbach in Salzburg. Sowel Leopold as die vyftienjarige Wolfgang Mozart het in die eerste uitvoering gespeel, en Mozart het die struktuur, koorkontrapunt en stemming vir sy eie Requiem van 1791 geleen.",
+    "significance": "Die regstreekse musikale model vir Mozart se Requiem en 'n hoogtepunt van Klassieke liturgiese musiek."
+  },
+  "cherubini-requiem-c-minor": {
+    "title": "Requiem in C-mineur",
+    "instrumentation": "Koor, orkes",
+    "description": "Geskryf vir die herdenking van koning Lodewyk XVI se teregstelling, laat Cherubini se Requiem vokale soliste heeltemal weg en steun op streng koorteksture, plegtige koperblasers en een skrikwekkende tamtamslag in die Dies Irae. Beethoven het verklaar dit sou sy enigste model wees as hy ooit 'n Requiem skryf.",
+    "significance": "Deur Beethoven, Schumann en Brahms geprys as die beste Requiem ná Mozart s'n."
+  },
+  "schumann-requiem": {
+    "title": "Requiem in D-mol majeur",
+    "instrumentation": "Soliste, koor, orkes",
+    "description": "Twee jaar voor Schumann se geestelike ineenstorting in Düsseldorf gekomponeer, vermeng hierdie laat Latynse Requiem Bach-agtige kontrapunt met warm Romantiese liriek. Schumann het na bewering vir Clara gesê hy skryf dit vir homself.",
+    "significance": "'n Diep persoonlike laat gewyde werk tussen Klassieke ingetogenheid en Romantiese verinnerliking."
+  },
+  "saint-saens-requiem": {
+    "title": "Requiem",
+    "instrumentation": "Soliste, koor, orkes, groot orrel",
+    "description": "In net agt dae geskryf om 'n bemaking van sy vriend en beskermheer Albert Libon na te kom, kombineer Saint-Saëns se Requiem dramatiese Dies Irae-koperfanfares met helder harp-, orrel- en koorskrif vir Franse katedraalakoestiek.",
+    "significance": "'n Belangrike skakel in die Franse Requiem-tradisie tussen Berlioz en Fauré."
+  },
+  "faure-requiem": {
+    "title": "Requiem in D-mineur",
+    "instrumentation": "Sopraan, bariton, koor, orkes, orrel",
+    "description": "Fauré het met die apokaliptiese tradisie van Berlioz en Verdi gebreek deur die Dies Irae-sekwens weg te laat — net die tere Pie Jesu behou hy — en af te sluit met die stralende In Paradisum. Hy het dit as 'n 'wiegelied van die dood' beskryf wat vrede bo oordeel plaas.",
+    "significance": "Een van die geliefdste koorwerke ooit, wat die Requiem rondom kalmte en hoop herdefinieer het."
+  },
+  "dvorak-requiem": {
+    "title": "Requiem",
+    "instrumentation": "Soliste, koor, orkes",
+    "description": "In opdrag van die Birminghamse Driejaarlikse Musiekfees geskryf, word Dvořák se monumentale Requiem deurgaans saamgebind deur 'n spookagtige viernoot-chromatiese motief vir sterflikheid. Sonder koppeling aan 'n enkele sterfgeval weerspieël dit sy vrome Katolieke geloof met simfoniese rykdom.",
+    "significance": "'n Indrukwekkende laat-Romantiese simfoniese Requiem verenig deur 'n herhalende sikliese motief."
+  },
+  "hindemith-lilacs-requiem": {
+    "title": "When Lilacs Last in the Dooryard Bloom'd ('n Requiem vir ons geliefdes)",
+    "instrumentation": "Mezzosopraan, bariton, koor, orkes",
+    "description": "In opdrag van Robert Shaw ná die dood van Franklin D. Roosevelt geskryf, toonset Hindemith se sekulêre Amerikaanse Requiem Walt Whitman se treursang vir Abraham Lincoln. Opgedra aan al die gesneuweldes van die Tweede Wêreldoorlog, verweef dit kontrapuntiese meesterskap met stille burgerlike rou.",
+    "significance": "'n Mylpaal onder twintigste-eeuse nie-liturgiese Requiems wat Whitman se poësie met Duitse polifonie verbind."
+  },
+  "durufle-requiem": {
+    "title": "Requiem",
+    "instrumentation": "Mezzosopraan, bariton, koor, orrel (of orkes)",
+    "description": "Elke deel van Duruflé se Requiem is direk geweef uit die Middeleeuse Gregoriaanse gesange van die Roomse Missa pro defunctis, geharmoniseer met ryk modale Impressionistiese kleure. Net soos Fauré laat hy die Dies Irae weg en eindig hy in die stille gloed van In Paradisum.",
+    "significance": "Die twintigste eeu se hoogste samesmelting van Gregoriaanse sang en moderne Franse harmonie."
+  },
+  "stravinsky-requiem-canticles": {
+    "title": "Requiem Canticles",
+    "instrumentation": "Alt, bas, koor, orkes",
+    "description": "Strawinski se laaste groot werk pers uittreksels uit die Latynse Dodemis saam tot vyftien skerp, juweelagtige minute met twaalftoon-serialisme. By sy eie begrafnis in Venesië uitgevoer, klink die rituele klokke en gesproke Libera me tegelyk oeroud en streng.",
+    "significance": "'n Gekonsentreerde laat seriële meesterwerk wat dikwels 'n 'sak-Requiem' genoem word."
   }
 }

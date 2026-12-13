@@ -22,5 +22,33 @@
     "birthPlace": "Żelazowa Wola, Księstwo Warszawskie",
     "nationality": "Polski",
     "wikipediaSlug": "Fryderyk_Chopin"
+  },
+  "michael-haydn": {
+    "name": "Michael Haydn",
+    "shortName": "M. Haydn",
+    "birthPlace": "Rohrau, Arcyksięstwo Austrii",
+    "nationality": "austriacki",
+    "biography": "Młodszy brat Josepha Haydna i wybitny mistrz austriackiej muzyki sakralnej w Salzburgu. Jego Missa pro defuncto Archiepiscopo Sigismundo (1771) bezpośrednio wpłynęła na Requiem Mozarta dwadzieścia lat później, a zarówno Joseph Haydn, jak i Schubert wysoko cenili jego twórczość liturgiczną."
+  },
+  "luigi-cherubini": {
+    "name": "Luigi Cherubini",
+    "shortName": "Cherubini",
+    "birthPlace": "Florencja, Wielkie Księstwo Toskanii",
+    "nationality": "włoski",
+    "biography": "Urodzony we Włoszech kompozytor, który większość kariery spędził w Paryżu i przez dwadzieścia lat kierował tamtejszym Konserwatorium. Podziwiany przez Beethovena jako największy dramatyczny kompozytor epoki, w późniejszych latach zwrócił się ku surowej, polifonicznej muzyce sakralnej z Requiem c-moll na czele."
+  },
+  "gabriel-faure": {
+    "name": "Gabriel Fauré",
+    "shortName": "Fauré",
+    "birthPlace": "Pamiers, Francja",
+    "nationality": "francuski",
+    "biography": "Kluczowy pomost między francuskim romantyzmem a modernizmem XX wieku; był organistą kościoła La Madeleine i dyrektorem Konserwatorium Paryskiego. Jego świetliste Requiem d-moll przekształciło mszę żałobną w cichą kołysankę wiecznego spoczynku, pomijając groźne Dies Irae."
+  },
+  "maurice-durufle": {
+    "name": "Maurice Duruflé",
+    "shortName": "Duruflé",
+    "birthPlace": "Louviers, Francja",
+    "nationality": "francuski",
+    "biography": "Francuski organista i niezwykle samokrytyczny kompozytor, który opublikował zaledwie czternaście utworów. Przez ponad pół wieku organista kościoła Saint-Étienne-du-Mont w Paryżu, połączył chorał gregoriański z harmonią impresjonistyczną w swoim słynnym Requiem op. 9."
   }
 }
