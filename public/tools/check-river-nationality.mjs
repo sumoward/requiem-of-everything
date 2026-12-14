@@ -9,7 +9,7 @@ const locales = ['en-GB', 'af-ZA', 'es-ES', 'fr-FR', 'pl-PL'];
 const dataContext = { window: {} };
 vm.runInNewContext(await readFile(path.join(root, 'common/data.js'), 'utf8'), dataContext, { filename: 'common/data.js' });
 const baseComposers = dataContext.window.ROE_DATA.composers;
-assert.equal(baseComposers.length, 56, 'expected all 56 River composers');
+assert.equal(baseComposers.length, 60, 'expected all 60 River composers');
 const englishNationality = new Map(baseComposers.map(composer => [composer.id, composer.nationality]));
 
 const i18nSource = await readFile(path.join(root, 'common/i18n.js'), 'utf8');

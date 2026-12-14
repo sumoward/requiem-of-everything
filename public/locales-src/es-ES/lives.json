@@ -927,5 +927,59 @@
     "links": [
       "Conoce a Copland, quien se convierte en su mentor y amigo de toda la vida"
     ]
+  },
+  "turlough-ocarolan": {
+    "pts": [
+      null,
+      "Cegado por la viruela a los 18 años; adopta el arpa irlandesa",
+      "Compone Sí Bheag, Sí Mhór como arpista itinerante",
+      "Célebre en todo Connacht por sus planxties y canciones",
+      "Escribe Carolan’s Concerto en estilo irlandés-italiano",
+      "Llora a su esposa Mary Maguire en conmovedores aires tardíos",
+      "Muere en Alderford House tras su Farewell to Music"
+    ],
+    "links": []
+  },
+  "john-field": {
+    "pts": [
+      "Aprendiz de Muzio Clementi en Londres",
+      "Interpreta su Primer Concierto para piano en Londres",
+      "Se establece en San Petersburgo como virtuoso y maestro",
+      "Inventa el nocturno para piano con melodías cantables",
+      "Se traslada a Moscú; venerado en Rusia y Europa",
+      "Realiza giras por Londres y París; conoce a Chopin y Liszt",
+      "Muere en Moscú, recordado como padre del nocturno"
+    ],
+    "links": [
+      "Chopin lo escucha en París y transforma su nocturno"
+    ]
+  },
+  "charles-villiers-stanford": {
+    "pts": [
+      "Ingresa en Queens’ College, Cambridge, como organista becario",
+      "Estudia en Leipzig y Berlín con Reinecke y Kiel",
+      "Profesor fundador del Royal College of Music",
+      "La Sinfonía Irlandesa entrelaza aires populares en forma sinfónica",
+      "Compone su Réquiem, Op. 63, estrenado en 1897",
+      "Songs of the Sea y sus servicios sacros logran gran prestigio",
+      "Muere en Londres; enterrado en la abadía de Westminster"
+    ],
+    "links": [
+      "Defiende las sinfonías de Brahms en Gran Bretaña",
+      "El auge de Elgar rivaliza con el prestigio de Stanford en Gran Bretaña"
+    ]
+  },
+  "ina-boyle": {
+    "pts": [
+      null,
+      "Estudia contrapunto en Dublín con Buck y Kitson",
+      "The Magic Harp gana el Premio Carnegie Trust",
+      "Comienza a estudiar en Londres con Ralph Vaughan Williams",
+      "Completa su Sinfonía Glencree en el condado de Wicklow",
+      "Su Concierto para violín se interpreta en Dublín y Londres",
+      "Compone obras orquestales y corales en Wicklow",
+      "Muere en Enniskerry; sus partituras se recuperan décadas después"
+    ],
+    "links": []
   }
 }

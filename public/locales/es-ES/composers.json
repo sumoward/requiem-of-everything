@@ -390,5 +390,33 @@
     "birthPlace": "Lawrence, Massachusetts, Estados Unidos",
     "nationality": "Estadounidense",
     "biography": "Director de orquesta, compositor, pianista y carismático pedagogo que tendió puentes entre la sala de conciertos, la sinagoga y Broadway. Como director titular de la Filarmónica de Nueva York impulsó el renacimiento moderno de las sinfonías de Mahler, mientras su propia música fundía ritmos de jazz, herencia litúrgica judía y oficio sinfónico desde West Side Story hasta Chichester Psalms."
+  },
+  "turlough-ocarolan": {
+    "name": "Turlough O'Carolan",
+    "shortName": "O'Carolan",
+    "birthPlace": "Nobber, condado de Meath, Irlanda",
+    "nationality": "Irlandés",
+    "biography": "El arpista itinerante y compositor más célebre de Irlanda. Cegado por la viruela a los dieciocho años, O'Carolan recorrió Connacht y el Úlster componiendo más de doscientas melodías y vivaces 'planxties' para mecenas irlandeses, fundiendo con naturalidad la tradición gaélica del arpa con los estilos barrocos italianos de Corelli y Vivaldi."
+  },
+  "john-field": {
+    "name": "John Field",
+    "shortName": "Field",
+    "birthPlace": "Dublín, Irlanda",
+    "nationality": "Irlandés",
+    "biography": "Pianista y compositor dublinés que inventó el nocturno para piano. Aprendiz de Muzio Clementi en Londres antes de establecerse en San Petersburgo y Moscú en 1803, Field inauguró un estilo cantabile bañado en pedal que inspiró directamente a Frédéric Chopin y dio forma a la música pianística romántica del siglo XIX."
+  },
+  "charles-villiers-stanford": {
+    "name": "Charles Villiers Stanford",
+    "shortName": "Stanford",
+    "birthPlace": "Dublín, Irlanda",
+    "nationality": "Irlandés",
+    "biography": "Compositor, director y formidable pedagogo dublinés que impulsó el renacimiento musical británico e irlandés. Profesor fundador del Royal College of Music —donde formó a Vaughan Williams, Holst e Ireland—, Stanford unió el oficio sinfónico brahmsiano con la melodía popular irlandesa en siete sinfonías, música sacra anglicana, canciones y su dramático Réquiem, Op. 63."
+  },
+  "ina-boyle": {
+    "name": "Ina Boyle",
+    "shortName": "Boyle",
+    "birthPlace": "Bushey Park, Enniskerry, condado de Wicklow, Irlanda",
+    "nationality": "Irlandesa",
+    "biography": "La compositora orquestal más prolífica de Irlanda en la primera mitad del siglo XX. Trabajando en gran medida en tranquilo aislamiento en el condado de Wicklow mientras estudiaba periódicamente con Ralph Vaughan Williams en Londres, Boyle escribió tres sinfonías, un concierto para violín, ballets y luminosos poemas sinfónicos arraigados en el paisaje y el mito irlandeses."
   }
 }

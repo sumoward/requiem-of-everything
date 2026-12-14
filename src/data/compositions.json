@@ -3762,5 +3762,172 @@
       "liturgical"
     ],
     "spotifyUrl": "https://open.spotify.com/search/Bernstein%20Chichester%20Psalms"
+  },
+  {
+    "id": "ocarolan-si-bheag-si-mhor",
+    "title": "Sí Bheag, Sí Mhór",
+    "composerId": "turlough-ocarolan",
+    "yearComposed": 1691,
+    "genre": "chamber-music",
+    "instrumentation": "Irish harp",
+    "description": "Traditionally regarded as O'Carolan's very first composition, this haunting waltz-like air takes its name from two fairy hills in County Leitrim. Its poised, melancholy melody has endured for over three centuries as a cornerstone of Irish traditional and chamber repertoire.",
+    "significance": "O'Carolan's earliest and most beloved air, bridging Gaelic oral tradition and Baroque lyricism.",
+    "tags": [
+      "irish",
+      "baroque",
+      "harp",
+      "folk"
+    ],
+    "spotifyUrl": "https://open.spotify.com/search/O'Carolan%20Si%20Bheag%20Si%20Mhor"
+  },
+  {
+    "id": "ocarolan-carolans-concerto",
+    "title": "Carolan's Concerto",
+    "composerId": "turlough-ocarolan",
+    "yearComposed": 1720,
+    "genre": "concerto",
+    "instrumentation": "Irish harp, strings",
+    "description": "Named in honour of his patron Mrs Power, this exuberant dance-like piece showcases O'Carolan's admiration for Italian Baroque string concertos by Corelli and Vivaldi, translating driving violin sequences into sparkling Irish harp figuration.",
+    "significance": "The finest surviving example of O'Carolan's fusion of Irish harp idiom and Italian Baroque concerto style.",
+    "tags": [
+      "irish",
+      "baroque",
+      "harp",
+      "concerto"
+    ],
+    "spotifyUrl": "https://open.spotify.com/search/O'Carolan%20Carolan's%20Concerto"
+  },
+  {
+    "id": "field-piano-concerto-2",
+    "title": "Piano Concerto No. 2 in A-flat major",
+    "composerId": "john-field",
+    "yearComposed": 1811,
+    "genre": "concerto",
+    "instrumentation": "Piano, orchestra",
+    "key": "A-flat major",
+    "description": "Field's most celebrated concerto pairs a sweeping, lyrical opening movement with a brief, tender Poco adagio and a dancing polonaise-style rondo. Admirers across Europe—including Chopin and Schumann—praised its poetic keyboard writing and singing tone.",
+    "significance": "A pivotal early Romantic piano concerto that bridged Mozart's elegance and Chopin's lyricism.",
+    "wikipediaSlug": "Piano_Concerto_No._2_(Field)",
+    "tags": [
+      "irish",
+      "early-romantic",
+      "piano",
+      "concerto"
+    ],
+    "spotifyUrl": "https://open.spotify.com/search/John%20Field%20Piano%20Concerto%20No.%202"
+  },
+  {
+    "id": "field-nocturnes",
+    "title": "Eighteen Nocturnes",
+    "composerId": "john-field",
+    "yearComposed": 1812,
+    "yearCompleted": 1836,
+    "genre": "nocturne",
+    "instrumentation": "Solo piano",
+    "description": "Short, intimate character pieces featuring a dreaming right-hand bel canto melody floated over undulating left-hand arpeggios sustained by the damper pedal. Field created the genre itself, giving Romantic piano music one of its most enduring poetic forms.",
+    "significance": "Invented the piano nocturne and provided the direct model for Frédéric Chopin's nocturnes.",
+    "wikipediaSlug": "Nocturnes_(Field)",
+    "tags": [
+      "irish",
+      "early-romantic",
+      "piano",
+      "nocturne",
+      "iconic"
+    ],
+    "spotifyUrl": "https://open.spotify.com/search/John%20Field%20Nocturnes"
+  },
+  {
+    "id": "stanford-requiem",
+    "title": "Requiem",
+    "catalogueNumber": "Op. 63",
+    "composerId": "charles-villiers-stanford",
+    "yearComposed": 1896,
+    "genre": "requiem",
+    "instrumentation": "Soloists, chorus, orchestra",
+    "key": "D minor",
+    "description": "Written in memory of the painter Frederic Leighton and premiered at the 1897 Birmingham Festival, Stanford's Latin Requiem balances Verdi-inspired operatic drama in the Dies Irae with noble, Brahmsian choral counterpoint and a serene, consoling Lux Aeterna.",
+    "significance": "A major late-Romantic Irish Requiem that earned warm admiration from Verdi and Elgar.",
+    "tags": [
+      "irish",
+      "late-romantic",
+      "requiem",
+      "sacred",
+      "choral"
+    ],
+    "spotifyUrl": "https://open.spotify.com/search/Stanford%20Requiem%20Op.%2063"
+  },
+  {
+    "id": "stanford-songs-of-the-sea",
+    "title": "Songs of the Sea",
+    "catalogueNumber": "Op. 91",
+    "composerId": "charles-villiers-stanford",
+    "yearComposed": 1904,
+    "genre": "choral",
+    "instrumentation": "Baritone, male (or mixed) chorus, orchestra",
+    "description": "Five vivid maritime settings of poems by Henry Newbolt—including 'Drake's Drum' and 'The Old Superb'—that shift effortlessly from rousing nautical energy to hushed, atmospheric stillness.",
+    "significance": "One of Stanford's most popular orchestral song cycles and a staple of British and Irish choral societies.",
+    "wikipediaSlug": "Songs_of_the_Sea_(Stanford)",
+    "tags": [
+      "irish",
+      "late-romantic",
+      "choral",
+      "vocal"
+    ],
+    "spotifyUrl": "https://open.spotify.com/search/Stanford%20Songs%20of%20the%20Sea"
+  },
+  {
+    "id": "stanford-the-blue-bird",
+    "title": "The Blue Bird",
+    "catalogueNumber": "Op. 119, No. 3",
+    "composerId": "charles-villiers-stanford",
+    "yearComposed": 1910,
+    "genre": "choral",
+    "instrumentation": "Unaccompanied mixed chorus",
+    "key": "G-flat major",
+    "description": "A miniature masterpiece setting Mary Coleridge's poem of a blue bird gliding over a still lake. A single high soprano voice floats above shimmering, impressionistic choral harmonies that suspend time for three luminous minutes.",
+    "significance": "Widely regarded as one of the finest unaccompanied part-songs in the English-language choral repertoire.",
+    "wikipediaSlug": "The_Blue_Bird_(Stanford)",
+    "tags": [
+      "irish",
+      "late-romantic",
+      "choral",
+      "iconic"
+    ],
+    "spotifyUrl": "https://open.spotify.com/search/Stanford%20The%20Blue%20Bird"
+  },
+  {
+    "id": "boyle-the-magic-harp",
+    "title": "The Magic Harp",
+    "composerId": "ina-boyle",
+    "yearComposed": 1919,
+    "genre": "overture",
+    "instrumentation": "Orchestra",
+    "description": "An atmospheric orchestral rhapsody inspired by Irish legend, evoking three moods of the mythical harp—joy, sorrow, and sleep—through lush string textures, modal harmonies, and delicate harp and woodwind solos.",
+    "significance": "Won the Carnegie United Kingdom Trust Award in 1920, bringing international recognition to Boyle's orchestral voice.",
+    "tags": [
+      "irish",
+      "modern",
+      "orchestral",
+      "pastoral"
+    ],
+    "spotifyUrl": "https://open.spotify.com/search/Ina%20Boyle%20The%20Magic%20Harp"
+  },
+  {
+    "id": "boyle-glencree-symphony",
+    "title": "Symphony No. 1 \"Glencree\"",
+    "composerId": "ina-boyle",
+    "yearComposed": 1924,
+    "yearCompleted": 1927,
+    "genre": "symphony",
+    "instrumentation": "Orchestra",
+    "description": "Subtitled 'In the Wicklow Hills', Boyle's first symphony paints the sweeping valleys, mists, and light of County Wicklow in three expansive movements that blend modal lyricism with late-Romantic orchestral warmth.",
+    "significance": "A landmark early twentieth-century Irish symphony rediscovered and recorded nearly a century after its composition.",
+    "tags": [
+      "irish",
+      "modern",
+      "symphony",
+      "pastoral"
+    ],
+    "spotifyUrl": "https://open.spotify.com/search/Ina%20Boyle%20Glencree%20Symphony"
   }
 ]

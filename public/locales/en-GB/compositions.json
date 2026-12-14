@@ -1132,5 +1132,59 @@
     "instrumentation": "Boy soprano (or countertenor), chorus, orchestra",
     "description": "Commissioned for Chichester Cathedral and sung entirely in Hebrew, this three-movement choral work pairs exuberant 7/4 dance rhythms in Psalm 100 with a serene boy-soprano setting of Psalm 23 interrupted by raging brass, closing with Psalm 131 and a radiant prayer for peace ('Behold how good and how pleasant it is for brethren to dwell together in unity').",
     "significance": "One of the most beloved sacred choral works of the twentieth century, uniting Jewish Hebrew liturgy with the Anglican cathedral tradition."
+  },
+  "ocarolan-si-bheag-si-mhor": {
+    "title": "Sí Bheag, Sí Mhór",
+    "instrumentation": "Irish harp",
+    "description": "Traditionally regarded as O'Carolan's very first composition, this haunting waltz-like air takes its name from two fairy hills in County Leitrim. Its poised, melancholy melody has endured for over three centuries as a cornerstone of Irish traditional and chamber repertoire.",
+    "significance": "O'Carolan's earliest and most beloved air, bridging Gaelic oral tradition and Baroque lyricism."
+  },
+  "ocarolan-carolans-concerto": {
+    "title": "Carolan's Concerto",
+    "instrumentation": "Irish harp, strings",
+    "description": "Named in honour of his patron Mrs Power, this exuberant dance-like piece showcases O'Carolan's admiration for Italian Baroque string concertos by Corelli and Vivaldi, translating driving violin sequences into sparkling Irish harp figuration.",
+    "significance": "The finest surviving example of O'Carolan's fusion of Irish harp idiom and Italian Baroque concerto style."
+  },
+  "field-piano-concerto-2": {
+    "title": "Piano Concerto No. 2 in A-flat major",
+    "instrumentation": "Piano, orchestra",
+    "description": "Field's most celebrated concerto pairs a sweeping, lyrical opening movement with a brief, tender Poco adagio and a dancing polonaise-style rondo. Admirers across Europe—including Chopin and Schumann—praised its poetic keyboard writing and singing tone.",
+    "significance": "A pivotal early Romantic piano concerto that bridged Mozart's elegance and Chopin's lyricism."
+  },
+  "field-nocturnes": {
+    "title": "Eighteen Nocturnes",
+    "instrumentation": "Solo piano",
+    "description": "Short, intimate character pieces featuring a dreaming right-hand bel canto melody floated over undulating left-hand arpeggios sustained by the damper pedal. Field created the genre itself, giving Romantic piano music one of its most enduring poetic forms.",
+    "significance": "Invented the piano nocturne and provided the direct model for Frédéric Chopin's nocturnes."
+  },
+  "stanford-requiem": {
+    "title": "Requiem",
+    "instrumentation": "Soloists, chorus, orchestra",
+    "description": "Written in memory of the painter Frederic Leighton and premiered at the 1897 Birmingham Festival, Stanford's Latin Requiem balances Verdi-inspired operatic drama in the Dies Irae with noble, Brahmsian choral counterpoint and a serene, consoling Lux Aeterna.",
+    "significance": "A major late-Romantic Irish Requiem that earned warm admiration from Verdi and Elgar."
+  },
+  "stanford-songs-of-the-sea": {
+    "title": "Songs of the Sea",
+    "instrumentation": "Baritone, male (or mixed) chorus, orchestra",
+    "description": "Five vivid maritime settings of poems by Henry Newbolt—including 'Drake's Drum' and 'The Old Superb'—that shift effortlessly from rousing nautical energy to hushed, atmospheric stillness.",
+    "significance": "One of Stanford's most popular orchestral song cycles and a staple of British and Irish choral societies."
+  },
+  "stanford-the-blue-bird": {
+    "title": "The Blue Bird",
+    "instrumentation": "Unaccompanied mixed chorus",
+    "description": "A miniature masterpiece setting Mary Coleridge's poem of a blue bird gliding over a still lake. A single high soprano voice floats above shimmering, impressionistic choral harmonies that suspend time for three luminous minutes.",
+    "significance": "Widely regarded as one of the finest unaccompanied part-songs in the English-language choral repertoire."
+  },
+  "boyle-the-magic-harp": {
+    "title": "The Magic Harp",
+    "instrumentation": "Orchestra",
+    "description": "An atmospheric orchestral rhapsody inspired by Irish legend, evoking three moods of the mythical harp—joy, sorrow, and sleep—through lush string textures, modal harmonies, and delicate harp and woodwind solos.",
+    "significance": "Won the Carnegie United Kingdom Trust Award in 1920, bringing international recognition to Boyle's orchestral voice."
+  },
+  "boyle-glencree-symphony": {
+    "title": "Symphony No. 1 \"Glencree\"",
+    "instrumentation": "Orchestra",
+    "description": "Subtitled 'In the Wicklow Hills', Boyle's first symphony paints the sweeping valleys, mists, and light of County Wicklow in three expansive movements that blend modal lyricism with late-Romantic orchestral warmth.",
+    "significance": "A landmark early twentieth-century Irish symphony rediscovered and recorded nearly a century after its composition."
   }
 }

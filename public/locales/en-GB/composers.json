@@ -390,5 +390,33 @@
     "birthPlace": "Lawrence, Massachusetts, United States",
     "nationality": "American",
     "biography": "Conductor, composer, pianist, and charismatic educator who bridged the concert hall, the synagogue, and Broadway. As Music Director of the New York Philharmonic he led the modern revival of Mahler's symphonies, while his own music fused jazz rhythms, Jewish liturgical heritage, and symphonic craft in works from West Side Story to Chichester Psalms."
+  },
+  "turlough-ocarolan": {
+    "name": "Turlough O'Carolan",
+    "shortName": "O'Carolan",
+    "birthPlace": "Nobber, County Meath, Ireland",
+    "nationality": "Irish",
+    "biography": "Ireland's most celebrated itinerant harper and composer. Blinded by smallpox at eighteen, O'Carolan travelled across Connacht and Ulster composing more than two hundred airs and lively 'planxties' for Irish patrons, seamlessly fusing native Gaelic harp tradition with the Italian Baroque styles of Corelli and Vivaldi."
+  },
+  "john-field": {
+    "name": "John Field",
+    "shortName": "Field",
+    "birthPlace": "Dublin, Ireland",
+    "nationality": "Irish",
+    "biography": "Dublin-born pianist and composer who invented the piano nocturne. Apprenticed to Muzio Clementi in London before settling in St Petersburg and Moscow in 1803, Field pioneered a singing, pedal-bathed cantabile style that directly inspired Frédéric Chopin and shaped nineteenth-century Romantic piano music."
+  },
+  "charles-villiers-stanford": {
+    "name": "Charles Villiers Stanford",
+    "shortName": "Stanford",
+    "birthPlace": "Dublin, Ireland",
+    "nationality": "Irish",
+    "biography": "Dublin-born composer, conductor, and formidable teacher who helped spark the British and Irish musical renaissance. A founding professor at the Royal College of Music—where he taught Vaughan Williams, Holst, and Ireland—Stanford combined Brahmsian symphonic craft with Irish folk melody across seven symphonies, Anglican church music, songs, and his dramatic Requiem, Op. 63."
+  },
+  "ina-boyle": {
+    "name": "Ina Boyle",
+    "shortName": "Boyle",
+    "birthPlace": "Bushey Park, Enniskerry, County Wicklow, Ireland",
+    "nationality": "Irish",
+    "biography": "Ireland's most prolific female orchestral composer of the early twentieth century. Working largely in quiet isolation in County Wicklow while studying periodically with Ralph Vaughan Williams in London, Boyle wrote three symphonies, a violin concerto, ballets, and luminous tone poems rooted in Irish landscape and myth."
   }
 }
