@@ -1114,5 +1114,23 @@
     "instrumentation": "Contralto, bajo, coro, orquesta",
     "description": "La última gran obra de Stravinski condensa fragmentos de la misa latina de difuntos en quince minutos sobrios y cincelados mediante el serialismo dodecafónico. Interpretada en su propio funeral en Venecia, sus campanas rituales y su Libera me recitado suenan arcaicos y austeros.",
     "significance": "Una obra maestra serial tardía de gran concisión, a menudo llamada «Réquiem de bolsillo»."
+  },
+  "bernstein-candide": {
+    "title": "Candide",
+    "instrumentation": "Solistas, coro, orquesta",
+    "description": "Una brillante opereta cómica basada en la sátira de Voltaire, célebre por su vertiginosa Obertura y la deslumbrante aria de coloratura Glitter and Be Gay. Aunque su primera temporada en Broadway fue breve, su ingenio afilado y su final lírico Make Our Garden Grow le aseguraron un lugar duradero en los teatros de ópera del mundo.",
+    "significance": "Una fusión histórica del oficio de la opereta europea y la energía teatral estadounidense."
+  },
+  "bernstein-west-side-story": {
+    "title": "West Side Story",
+    "instrumentation": "Solistas, coro, orquesta",
+    "description": "Una reinterpretación moderna de Romeo y Julieta entre bandas callejeras rivales de Nueva York, con letras de Stephen Sondheim. Construida sobre el inquieto intervalo del tritono, su partitura funde desarrollo sinfónico, ritmos de danza latinos, jazz y un arrebatador lirismo operístico.",
+    "significance": "Transformó el teatro musical estadounidense en un drama sinfónico estrechamente unificado."
+  },
+  "bernstein-chichester-psalms": {
+    "title": "Chichester Psalms",
+    "instrumentation": "Niño soprano (o contratenor), coro, orquesta",
+    "description": "Encargada para la catedral de Chichester y cantada íntegramente en hebreo, esta obra coral en tres movimientos combina exuberantes ritmos de danza en 7/4 en el Salmo 100 con una serena versión para niño soprano del Salmo 23 interrumpida por metales furiosos, y culmina con el Salmo 131 y una luminosa plegaria por la paz.",
+    "significance": "Una de las obras corales sacras más queridas del siglo XX, que une la liturgia hebrea judía con la tradición coral de las catedrales anglicanas."
   }
 }

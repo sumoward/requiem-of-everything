@@ -383,5 +383,12 @@
     "birthPlace": "Louviers, France",
     "nationality": "French",
     "biography": "French organist and hyper-self-critical composer who published only fourteen works. Titular organist at Saint-Étienne-du-Mont in Paris for over half a century, he fused Gregorian plainchant with Impressionist harmony in his beloved Requiem, Op. 9."
+  },
+  "leonard-bernstein": {
+    "name": "Leonard Bernstein",
+    "shortName": "Bernstein",
+    "birthPlace": "Lawrence, Massachusetts, United States",
+    "nationality": "American",
+    "biography": "Conductor, composer, pianist, and charismatic educator who bridged the concert hall, the synagogue, and Broadway. As Music Director of the New York Philharmonic he led the modern revival of Mahler's symphonies, while his own music fused jazz rhythms, Jewish liturgical heritage, and symphonic craft in works from West Side Story to Chichester Psalms."
   }
 }

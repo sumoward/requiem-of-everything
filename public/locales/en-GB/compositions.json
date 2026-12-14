@@ -1114,5 +1114,23 @@
     "instrumentation": "Contralto, bass, chorus, orchestra",
     "description": "Stravinsky's final major work condenses excerpts of the Latin Requiem Mass into fifteen stark, jewel-like minutes using twelve-tone serialism. Performed at his own funeral in Venice, its ritualistic chimes and chanted Libera me feel both ancient and austere.",
     "significance": "A concentrated late serial masterpiece often called a 'pocket Requiem'."
+  },
+  "bernstein-candide": {
+    "title": "Candide",
+    "instrumentation": "Soloists, chorus, orchestra",
+    "description": "A sparkling comic operetta based on Voltaire's satire, famed for its breakneck Overture and the dazzling coloratura aria Glitter and Be Gay. Though its initial Broadway run was brief, its razor-sharp wit and lyrical finale Make Our Garden Grow secured it a lasting place in opera houses worldwide.",
+    "significance": "A landmark fusion of European operetta craft and American theatrical energy."
+  },
+  "bernstein-west-side-story": {
+    "title": "West Side Story",
+    "instrumentation": "Soloists, chorus, orchestra",
+    "description": "A modern retelling of Romeo and Juliet set among rival New York street gangs, with lyrics by Stephen Sondheim. Built around the restless tritone interval, its score fuses symphonic development, Latin dance rhythms, jazz, and soaring operatic lyricism.",
+    "significance": "Transformed American musical theatre into a tightly unified symphonic drama."
+  },
+  "bernstein-chichester-psalms": {
+    "title": "Chichester Psalms",
+    "instrumentation": "Boy soprano (or countertenor), chorus, orchestra",
+    "description": "Commissioned for Chichester Cathedral and sung entirely in Hebrew, this three-movement choral work pairs exuberant 7/4 dance rhythms in Psalm 100 with a serene boy-soprano setting of Psalm 23 interrupted by raging brass, closing with Psalm 131 and a radiant prayer for peace ('Behold how good and how pleasant it is for brethren to dwell together in unity').",
+    "significance": "One of the most beloved sacred choral works of the twentieth century, uniting Jewish Hebrew liturgy with the Anglican cathedral tradition."
   }
 }

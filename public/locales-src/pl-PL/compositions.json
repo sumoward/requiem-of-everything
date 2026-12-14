@@ -1116,5 +1116,23 @@
     "instrumentation": "Alt, bas, chór, orkiestra",
     "description": "Ostatnie wielkie dzieło Strawińskiego kondensuje fragmenty łacińskiej mszy żałobnej w piętnaście surowych, precyzyjnych minut w technice dodekafonicznej. Wykonane na jego własnym pogrzebie w Wenecji, z rytualnymi dzwonami i skandowanym Libera me, brzmi archaicznie i ascetycznie.",
     "significance": "Skondensowane późne arcydzieło serialne, nazywane często „kieszonkowym Requiem”."
+  },
+  "bernstein-candide": {
+    "title": "Kandyd",
+    "instrumentation": "Soliści, chór, orkiestra",
+    "description": "Błyskotliwa operetka komiczna na podstawie satyry Woltera, słynąca z zawrotnej Uwertury i olśniewającej arii koloraturowej Glitter and Be Gay. Choć jej pierwsza seria na Broadwayu była krótka, cięty dowcip i liryczny finał Make Our Garden Grow zapewniły jej trwałe miejsce na scenach operowych świata.",
+    "significance": "Przełomowe połączenie kunsztu europejskiej operetki z amerykańską energią teatralną."
+  },
+  "bernstein-west-side-story": {
+    "title": "West Side Story",
+    "instrumentation": "Soliści, chór, orkiestra",
+    "description": "Współczesna wersja Romea i Julii osadzona wśród rywalizujących nowojorskich gangów ulicznych, ze słowami Stephena Sondheima. Zbudowana wokół niespokojnego interwału trytonu partytura łączy symfoniczne przetworzenie, latynoskie rytmy taneczne, jazz i porywający liryzm operowy.",
+    "significance": "Przekształciło amerykański teatr muzyczny w spójny dramat symfoniczny."
+  },
+  "bernstein-chichester-psalms": {
+    "title": "Psalmy z Chichester",
+    "instrumentation": "Sopran chłopięcy (lub kontratenor), chór, orkiestra",
+    "description": "Zamówione dla katedry w Chichester i śpiewane w całości po hebrajsku trzyczęściowe dzieło chóralne łączy żywiołowe rytmy taneczne w metrum 7/4 w Psalmie 100 z pogodnym sopranem chłopięcym w Psalmie 23 przerywanym gniewną blachą, a wieńczy je Psalm 131 i świetlista modlitwa o pokój.",
+    "significance": "Jedno z najbardziej cenionych sakralnych dzieł chóralnych XX wieku, łączące żydowską liturgię hebrajską z anglikańską tradycją katedralną."
   }
 }
