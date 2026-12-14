@@ -927,5 +927,59 @@
     "links": [
       "Rencontre Copland, qui devient son mentor et son ami pour la vie"
     ]
+  },
+  "turlough-ocarolan": {
+    "pts": [
+      null,
+      "Aveuglé par la variole à 18 ans ; adopte la harpe irlandaise",
+      "Compose Sí Bheag, Sí Mhór en harpiste itinérant",
+      "Célèbre dans tout le Connacht pour ses planxties et chants",
+      "Écrit Carolan’s Concerto dans un style irlando-italien",
+      "Pleure son épouse Mary Maguire dans des airs tardifs poignants",
+      "Meurt à Alderford House après son Farewell to Music"
+    ],
+    "links": []
+  },
+  "john-field": {
+    "pts": [
+      "Devient l'élève de Muzio Clementi à Londres",
+      "Crée son Premier Concerto pour piano à Londres",
+      "S'installe à Saint-Pétersbourg comme virtuose et professeur",
+      "Invente le nocturne pour piano aux mélodies chantantes",
+      "S'établit à Moscou ; vénéré en Russie et en Europe",
+      "En tournée à Londres et Paris ; rencontre Chopin et Liszt",
+      "Meurt à Moscou, célébré comme père du nocturne"
+    ],
+    "links": [
+      "Chopin l'entend à Paris et métamorphose son nocturne"
+    ]
+  },
+  "charles-villiers-stanford": {
+    "pts": [
+      "Entre à Queens’ College, Cambridge, comme organiste boursier",
+      "Étudie à Leipzig et Berlin avec Reinecke et Kiel",
+      "Professeur fondateur au Royal College of Music",
+      "Sa Symphonie irlandaise tisse des airs populaires dans la forme symphonique",
+      "Compose son Requiem, Op. 63, créé en 1897",
+      "Songs of the Sea et ses offices remportent un large succès",
+      "Meurt à Londres ; inhumé à l'abbaye de Westminster"
+    ],
+    "links": [
+      "Défend les symphonies de Brahms en Grande-Bretagne",
+      "L'essor d'Elgar rivalise avec le prestige de Stanford en Grande-Bretagne"
+    ]
+  },
+  "ina-boyle": {
+    "pts": [
+      null,
+      "Étudie le contrepoint à Dublin avec Buck et Kitson",
+      "The Magic Harp remporte le prix Carnegie Trust",
+      "Commence à étudier à Londres avec Ralph Vaughan Williams",
+      "Achève sa Symphonie Glencree dans le comté de Wicklow",
+      "Son Concerto pour violon est joué à Dublin et Londres",
+      "Compose des œuvres orchestrales et chorales à Wicklow",
+      "Meurt à Enniskerry ; ses partitions sont redécouvertes plus tard"
+    ],
+    "links": []
   }
 }

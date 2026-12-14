@@ -1494,5 +1494,106 @@
       "conductor",
       "sacred"
     ]
+  },
+  {
+    "id": "turlough-ocarolan",
+    "name": "Turlough O'Carolan",
+    "shortName": "O'Carolan",
+    "birthYear": 1670,
+    "deathYear": 1738,
+    "birthPlace": "Nobber, County Meath, Ireland",
+    "nationality": "Irish",
+    "era": "baroque",
+    "biography": "Ireland's most celebrated itinerant harper and composer. Blinded by smallpox at eighteen, O'Carolan travelled across Connacht and Ulster composing more than two hundred airs and lively 'planxties' for Irish patrons, seamlessly fusing native Gaelic harp tradition with the Italian Baroque styles of Corelli and Vivaldi.",
+    "portraitUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Maurice_O'Connor.jpg?width=220",
+    "wikipediaSlug": "Turlough_O'Carolan",
+    "compositionIds": [
+      "ocarolan-si-bheag-si-mhor",
+      "ocarolan-carolans-concerto"
+    ],
+    "tags": [
+      "irish",
+      "baroque",
+      "harp",
+      "folk",
+      "chamber"
+    ]
+  },
+  {
+    "id": "john-field",
+    "name": "John Field",
+    "shortName": "Field",
+    "birthYear": 1782,
+    "deathYear": 1837,
+    "birthPlace": "Dublin, Ireland",
+    "nationality": "Irish",
+    "era": "early-romantic",
+    "secondaryEras": [
+      "classical"
+    ],
+    "biography": "Dublin-born pianist and composer who invented the piano nocturne. Apprenticed to Muzio Clementi in London before settling in St Petersburg and Moscow in 1803, Field pioneered a singing, pedal-bathed cantabile style that directly inspired Frédéric Chopin and shaped nineteenth-century Romantic piano music.",
+    "portraitUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/John_Field_-_restoration1.jpg?width=220",
+    "wikipediaSlug": "John_Field_(composer)",
+    "compositionIds": [
+      "field-piano-concerto-2",
+      "field-nocturnes"
+    ],
+    "tags": [
+      "irish",
+      "early-romantic",
+      "piano",
+      "nocturne",
+      "concerto"
+    ]
+  },
+  {
+    "id": "charles-villiers-stanford",
+    "name": "Charles Villiers Stanford",
+    "shortName": "Stanford",
+    "birthYear": 1852,
+    "deathYear": 1924,
+    "birthPlace": "Dublin, Ireland",
+    "nationality": "Irish",
+    "era": "late-romantic",
+    "biography": "Dublin-born composer, conductor, and formidable teacher who helped spark the British and Irish musical renaissance. A founding professor at the Royal College of Music—where he taught Vaughan Williams, Holst, and Ireland—Stanford combined Brahmsian symphonic craft with Irish folk melody across seven symphonies, Anglican church music, songs, and his dramatic Requiem, Op. 63.",
+    "portraitUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Stanford-Bassano-1921.jpg?width=220",
+    "wikipediaSlug": "Charles_Villiers_Stanford",
+    "compositionIds": [
+      "stanford-requiem",
+      "stanford-songs-of-the-sea",
+      "stanford-the-blue-bird"
+    ],
+    "tags": [
+      "irish",
+      "late-romantic",
+      "choral",
+      "requiem",
+      "symphony",
+      "sacred"
+    ]
+  },
+  {
+    "id": "ina-boyle",
+    "name": "Ina Boyle",
+    "shortName": "Boyle",
+    "birthYear": 1889,
+    "deathYear": 1967,
+    "birthPlace": "Bushey Park, Enniskerry, County Wicklow, Ireland",
+    "nationality": "Irish",
+    "era": "modern",
+    "biography": "Ireland's most prolific female orchestral composer of the early twentieth century. Working largely in quiet isolation in County Wicklow while studying periodically with Ralph Vaughan Williams in London, Boyle wrote three symphonies, a violin concerto, ballets, and luminous tone poems rooted in Irish landscape and myth.",
+    "portraitUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ina_Boyle.jpg?width=220",
+    "wikipediaSlug": "Ina_Boyle",
+    "compositionIds": [
+      "boyle-the-magic-harp",
+      "boyle-glencree-symphony"
+    ],
+    "tags": [
+      "irish",
+      "modern",
+      "orchestral",
+      "symphony",
+      "pastoral"
+    ]
   }
 ]

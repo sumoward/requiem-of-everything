@@ -346,5 +346,22 @@ window.ROE_LIVES = {
     [1935,.15,.2],[1943,.45,.7,'Carnegie Hall debut replacing Walter makes him famous'],[1957,.95,.9,'West Side Story transforms American musical theatre'],[1958,.85,.95,'Appointed Music Director of the New York Philharmonic'],[1965,.9,.92,'Chichester Psalms sets Hebrew text for cathedral choir'],[1973,.7,.94,'Delivers the Norton Lectures at Harvard'],[1989,.4,.95,'Conducts Beethoven’s Ninth in Berlin as the Wall falls'],[1990,.15,.92,'Dies in New York, famed as composer and conductor']
   ], [
     peer(1937,'aaron-copland','Meets Copland, who becomes his lifelong mentor and friend')
-  ])
+    ]),
+  'turlough-ocarolan': life('turlough-ocarolan', [
+    [1684,.08,.1],[1688,.15,.2,'Blinded by smallpox at 18; takes up the Irish harp'],[1691,.35,.38,'Composes Sí Bheag, Sí Mhór as a travelling harper'],[1710,.65,.68,'Famed across Connacht for planxties and patron songs'],[1720,.9,.82,'Writes Carolan’s Concerto in Irish-Italian style'],[1733,.55,.85,'Mourns his wife Mary Maguire in poignant late airs'],[1738,.15,.84,'Dies at Alderford House after his Farewell to Music']
+  ], []),
+  'john-field': life('john-field', [
+    [1794,.2,.28,'Apprenticed to Muzio Clementi in London'],[1799,.38,.45,'Performs his First Piano Concerto in London'],[1803,.55,.58,'Settles in St Petersburg as virtuoso and teacher'],[1812,.95,.85,'Invents the piano nocturne with singing melodies'],[1821,.75,.88,'Moves to Moscow; revered across Russia and Europe'],[1832,.4,.8,'Tours London and Paris; meets Chopin and Liszt'],[1837,.12,.76,'Dies in Moscow, remembered as father of the nocturne']
+  ], [
+    peer(1832,'frederic-chopin','Chopin hears him in Paris and transforms his nocturne')
+  ]),
+  'charles-villiers-stanford': life('charles-villiers-stanford', [
+    [1870,.2,.25,'Enters Queens’ College, Cambridge as organ scholar'],[1874,.4,.42,'Studies in Leipzig and Berlin with Reinecke and Kiel'],[1883,.7,.72,'Founding professor at the Royal College of Music'],[1887,.85,.82,'Irish Symphony weaves folk airs into symphonic form'],[1896,.95,.88,'Composes his Requiem, Op. 63, premiered in 1897'],[1904,.8,.9,'Songs of the Sea and church services win wide acclaim'],[1924,.18,.86,'Dies in London; buried in Westminster Abbey']
+  ], [
+    peer(1877,'johannes-brahms','Champions Brahms’s symphonies in Britain'),
+    peer(1900,'edward-elgar','Elgar’s rise rivals Stanford’s standing in Britain')
+  ]),
+  'ina-boyle': life('ina-boyle', [
+    [1904,.1,.12],[1913,.2,.2,'Studies counterpoint in Dublin with Buck and Kitson'],[1919,.65,.55,'The Magic Harp wins the Carnegie Trust Award'],[1923,.75,.6,'Begins studying in London with Ralph Vaughan Williams'],[1927,.95,.68,'Completes her Glencree Symphony in County Wicklow'],[1935,.7,.65,'Violin Concerto performed in Dublin and London'],[1948,.55,.5,'Composes orchestral and choral works in Wicklow'],[1967,.12,.45,'Dies in Enniskerry; her scores are revived later']
+  ], [])
 };

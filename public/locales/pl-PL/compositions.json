@@ -83,5 +83,59 @@
     "instrumentation": "Sopran chłopięcy (lub kontratenor), chór, orkiestra",
     "description": "Zamówione dla katedry w Chichester i śpiewane w całości po hebrajsku trzyczęściowe dzieło chóralne łączy żywiołowe rytmy taneczne w metrum 7/4 w Psalmie 100 z pogodnym sopranem chłopięcym w Psalmie 23 przerywanym gniewną blachą, a wieńczy je Psalm 131 i świetlista modlitwa o pokój.",
     "significance": "Jedno z najbardziej cenionych sakralnych dzieł chóralnych XX wieku, łączące żydowską liturgię hebrajską z anglikańską tradycją katedralną."
+  },
+  "ocarolan-si-bheag-si-mhor": {
+    "title": "Sí Bheag, Sí Mhór",
+    "instrumentation": "Harfa irlandzka",
+    "description": "Tradycyjnie uznawana za pierwszą kompozycję O'Carolana, ta urzekająca melodia o walcowym pulsie bierze swą nazwę od dwóch baśniowych wzgórz w hrabstwie Leitrim. Jej wyważony, melancholijny śpiew od ponad trzech stuleci pozostaje filarem muzyki irlandzkiej.",
+    "significance": "Najwcześniejsza i najbardziej lubiana melodia O'Carolana, łącząca gaelicką tradycję ustną z barokowym liryzmem."
+  },
+  "ocarolan-carolans-concerto": {
+    "title": "Carolan's Concerto",
+    "instrumentation": "Harfa irlandzka, smyczki",
+    "description": "Nazwany na cześć mecenas pani Power, ten żywiołowy, taneczny utwór ukazuje podziw O'Carolana dla włoskich koncertów barokowych Corellego i Vivaldiego, przekładając figuracyjne pochody skrzypcowe na iskrzącą grę harfy irlandzkiej.",
+    "significance": "Najdoskonalszy zachowany przykład połączenia idiomu harfy irlandzkiej ze stylem włoskiego koncertu barokowego."
+  },
+  "field-piano-concerto-2": {
+    "title": "Koncert fortepianowy nr 2 As-dur",
+    "instrumentation": "Fortepian, orkiestra",
+    "description": "Najsłynniejszy koncert Fielda łączy szeroką, liryczną część pierwszą z krótkim, czułym Poco adagio i tanecznym rondem o charakterze poloneza. Jego poetycką fakturę fortepianową chwalili m.in. Chopin i Schumann.",
+    "significance": "Przełomowy wczesnoromantyczny koncert fortepianowy, pomost między elegancją Mozarta a liryzmem Chopina."
+  },
+  "field-nocturnes": {
+    "title": "Osiemnaście nokturnów",
+    "instrumentation": "Fortepian solo",
+    "description": "Krótkie, intymne miniatury, w których rozmarzona melodia bel canto w prawej ręce unosi się nad falującymi arpeggiami lewej ręki spowitymi pedałem. Field stworzył sam gatunek, dając romantycznej pianistyce jedną z najtrwalszych form poetyckich.",
+    "significance": "Zapoczątkował gatunek nokturnu fortepianowego i stał się bezpośrednim wzorem dla nokturnów Fryderyka Chopina."
+  },
+  "stanford-requiem": {
+    "title": "Requiem",
+    "instrumentation": "Soliści, chór, orkiestra",
+    "description": "Napisane ku pamięci malarza Frederica Leightona i wykonane po raz pierwszy na festiwalu w Birmingham w 1897 roku łacińskie Requiem Stanforda równoważy verdiowski dramatyzm Dies Irae ze szlachetnym, brahmsowskim kontrapunktem chóralnym i kojącym Lux Aeterna.",
+    "significance": "Wybitne późnoromantyczne irlandzkie Requiem, które zyskało ciepłe uznanie Verdiego i Elgara."
+  },
+  "stanford-songs-of-the-sea": {
+    "title": "Songs of the Sea",
+    "instrumentation": "Baryton, chór męski (lub mieszany), orkiestra",
+    "description": "Pięć barwnych pieśni morskich do wierszy Henry'ego Newbolta — w tym „Drake's Drum” i „The Old Superb” — swobodnie przechodzących od porywającej żeglarskiej energii do wyciszonego, nastrojowego skupienia.",
+    "significance": "Jeden z najpopularniejszych cyklów orkiestrowych Stanforda i stały punkt repertuaru chórów brytyjskich i irlandzkich."
+  },
+  "stanford-the-blue-bird": {
+    "title": "The Blue Bird",
+    "instrumentation": "Chór mieszany a cappella",
+    "description": "Miniaturowe arcydzieło do wiersza Mary Coleridge o błękitnym ptaku szybującym nad spokojnym jeziorem. Pojedynczy wysoki sopran unosi się nad migotliwą, impresjonistyczną harmonią chóralną, zatrzymując czas na trzy świetliste minuty.",
+    "significance": "Powszechnie uznawane za jedną z najpiękniejszych pieśni chóralnych a cappella w repertuarze anglojęzycznym."
+  },
+  "boyle-the-magic-harp": {
+    "title": "The Magic Harp",
+    "instrumentation": "Orkiestra",
+    "description": "Nastrojowa rapsodia orkiestrowa inspirowana irlandzką legendą, przywołująca trzy nastroje mitycznej harfy — radość, smutek i sen — poprzez bogate brzmienie smyczków, harmonie modalne oraz subtelne sola harfy i instrumentów dętych drewnianych.",
+    "significance": "Nagrodzona przez Carnegie United Kingdom Trust w 1920 roku, przynosząc międzynarodowe uznanie orkiestrowej twórczości Boyle."
+  },
+  "boyle-glencree-symphony": {
+    "title": "Symfonia nr 1 „Glencree”",
+    "instrumentation": "Orkiestra",
+    "description": "Z podtytułem „W górach Wicklow” pierwsza symfonia Boyle maluje rozległe doliny, mgły i światło hrabstwa Wicklow w trzech szeroko zakrojonych częściach łączących modalny liryzm z późnoromantycznym ciepłem orkiestry.",
+    "significance": "Przełomowa irlandzka symfonia początku XX wieku, odkryta na nowo i nagrana niemal stulecie po powstaniu."
   }
 }
