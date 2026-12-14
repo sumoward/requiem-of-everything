@@ -383,5 +383,12 @@
     "birthPlace": "Louviers, France",
     "nationality": "Français",
     "biography": "Organiste français et compositeur d’une extrême exigence qui ne publia que quatorze œuvres. Titulaire de l’orgue de Saint-Étienne-du-Mont à Paris pendant plus d’un demi-siècle, il unit le plain-chant grégorien à l’harmonie impressionniste dans son célèbre Requiem, op. 9."
+  },
+  "leonard-bernstein": {
+    "name": "Leonard Bernstein",
+    "shortName": "Bernstein",
+    "birthPlace": "Lawrence, Massachusetts, États-Unis",
+    "nationality": "Américain",
+    "biography": "Chef d'orchestre, compositeur, pianiste et pédagogue charismatique qui a jeté des ponts entre la salle de concert, la synagogue et Broadway. À la tête de l'Orchestre philharmonique de New York, il a mené la renaissance moderne des symphonies de Mahler, tandis que sa propre musique mêlait rythmes de jazz, héritage liturgique juif et métier symphonique, de West Side Story aux Chichester Psalms."
   }
 }

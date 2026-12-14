@@ -1468,5 +1468,31 @@
       "choral",
       "britten"
     ]
+  },
+  {
+    "id": "leonard-bernstein",
+    "name": "Leonard Bernstein",
+    "shortName": "Bernstein",
+    "birthYear": 1918,
+    "deathYear": 1990,
+    "birthPlace": "Lawrence, Massachusetts, United States",
+    "nationality": "American",
+    "era": "modern",
+    "biography": "Conductor, composer, pianist, and charismatic educator who bridged the concert hall, the synagogue, and Broadway. As Music Director of the New York Philharmonic he led the modern revival of Mahler's symphonies, while his own music fused jazz rhythms, Jewish liturgical heritage, and symphonic craft in works from West Side Story to Chichester Psalms.",
+    "portraitUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Leonard_Bernstein_by_Jack_Mitchell_(high_quality).jpg?width=220",
+    "wikipediaSlug": "Leonard_Bernstein",
+    "compositionIds": [
+      "bernstein-candide",
+      "bernstein-west-side-story",
+      "bernstein-chichester-psalms"
+    ],
+    "tags": [
+      "american",
+      "modern",
+      "choral",
+      "opera",
+      "conductor",
+      "sacred"
+    ]
   }
 ]

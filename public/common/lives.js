@@ -341,5 +341,10 @@ window.ROE_LIVES = {
     [1914,.12,.18],[1920,.35,.35,'Enters the Paris Conservatoire, studying with Dukas'],[1930,.65,.62,'Appointed titular organist at Saint-Étienne-du-Mont'],[1943,.75,.74,'Becomes professor of harmony at the Conservatoire'],[1947,1,.9,'Completes his Requiem built on Gregorian plainchant'],[1960,.62,.88,'Composes the Quatre Motets on Gregorian themes'],[1975,.2,.85,'A car crash ends his performing career'],[1986,.1,.84,'Dies near Paris, leaving a small, perfected catalogue']
   ], [
     peer(1920,'gabriel-faure','Inherits Fauré’s luminous, non-theatrical Requiem ideal')
+    ]),
+  'leonard-bernstein': life('leonard-bernstein', [
+    [1935,.15,.2],[1943,.45,.7,'Carnegie Hall debut replacing Walter makes him famous'],[1957,.95,.9,'West Side Story transforms American musical theatre'],[1958,.85,.95,'Appointed Music Director of the New York Philharmonic'],[1965,.9,.92,'Chichester Psalms sets Hebrew text for cathedral choir'],[1973,.7,.94,'Delivers the Norton Lectures at Harvard'],[1989,.4,.95,'Conducts Beethoven’s Ninth in Berlin as the Wall falls'],[1990,.15,.92,'Dies in New York, famed as composer and conductor']
+  ], [
+    peer(1937,'aaron-copland','Meets Copland, who becomes his lifelong mentor and friend')
   ])
 };

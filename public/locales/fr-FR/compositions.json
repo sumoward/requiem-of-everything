@@ -1114,5 +1114,23 @@
     "instrumentation": "Contralto, basse, chœur, orchestre",
     "description": "La dernière grande œuvre de Stravinsky condense des extraits de la messe latine des morts en quinze minutes ciselées grâce au sérialisme dodécaphonique. Jouée lors de ses propres funérailles à Venise, sa partition aux cloches rituelles et au Libera me psalmodié paraît à la fois archaïque et austère.",
     "significance": "Un chef-d’œuvre sériel tardif d’une rare densité, souvent qualifié de « Requiem de poche »."
+  },
+  "bernstein-candide": {
+    "title": "Candide",
+    "instrumentation": "Solistes, chœur, orchestre",
+    "description": "Une opérette comique étincelante d'après la satire de Voltaire, célèbre pour son Ouverture effrénée et l'éblouissant air de colorature Glitter and Be Gay. Malgré une première série brève à Broadway, son esprit acéré et son final lyrique Make Our Garden Grow lui ont assuré une place durable sur les scènes lyriques du monde entier.",
+    "significance": "Une fusion marquante du métier de l'opérette européenne et de l'énergie théâtrale américaine."
+  },
+  "bernstein-west-side-story": {
+    "title": "West Side Story",
+    "instrumentation": "Solistes, chœur, orchestre",
+    "description": "Une transposition moderne de Roméo et Juliette au cœur de gangs rivaux de New York, sur des paroles de Stephen Sondheim. Bâtie autour de l'intervalle inquiet du triton, sa partition mêle développement symphonique, rythmes de danse latins, jazz et lyrisme d'opéra.",
+    "significance": "A transformé la comédie musicale américaine en un drame symphonique étroitement unifié."
+  },
+  "bernstein-chichester-psalms": {
+    "title": "Chichester Psalms",
+    "instrumentation": "Soprano enfant (ou contre-ténor), chœur, orchestre",
+    "description": "Commandée pour la cathédrale de Chichester et chantée entièrement en hébreu, cette œuvre chorale en trois mouvements associe d'exubérants rythmes de danse à 7/4 dans le Psaume 100 à un Psaume 23 serein confié à un soprano enfant et troublé par des cuivres véhéments, avant de s'achever sur le Psaume 131 et une prière lumineuse pour la paix.",
+    "significance": "L'une des œuvres chorales sacrées les plus aimées du XXe siècle, unissant la liturgie hébraïque juive et la tradition chorale des cathédrales anglicanes."
   }
 }
