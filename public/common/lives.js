@@ -321,11 +321,11 @@ window.ROE_LIVES = {
   'michael-haydn': life('michael-haydn', [
     [1750,.12,.18],[1757,.35,.38,'Becomes Kapellmeister in Grosswardein'],[1763,.62,.58,'Appointed court composer in Salzburg'],[1771,.92,.78,'Writes the Schrattenbach Requiem in C minor'],[1782,.85,.82,'Succeeds Mozart as Salzburg cathedral organist'],[1798,.72,.85,'Revered across Austria for his sacred music'],[1806,.18,.82,'Dies in Salzburg, honoured for his church music']
   ], [
-    peer(1771,'wolfgang-amadeus-mozart','Mozart plays in his Requiem, later modelling K. 626 on it'),
+    peer(1772,'wolfgang-amadeus-mozart','Mozart plays in his Requiem, later modelling K. 626 on it'),
     peer(1782,'joseph-haydn','His older brother Joseph champions his church music')
   ]),
   'luigi-cherubini': life('luigi-cherubini', [
-    [1773,.12,.18],[1788,.48,.5,'Settles in Paris and shapes French opera'],[1797,.82,.78,'Médée premieres to acclaim in Paris'],[1805,.72,.82,'Visits Vienna; Beethoven admires his works'],[1816,1,.9,'Requiem in C minor premieres at Saint-Denis'],[1822,.75,.94,'Becomes director of the Paris Conservatoire'],[1836,.55,.9,'Completes his second Requiem for male voices'],[1842,.15,.86,'Dies in Paris at 81']
+    [1773,.12,.18],[1788,.48,.5,'Settles in Paris and shapes French opera'],[1797,.82,.78,'Médée premieres to acclaim in Paris'],[1805,.72,.82,'Visits Vienna; Beethoven admires his works'],[1817,1,.9,'Requiem in C minor premieres at Saint-Denis'],[1822,.75,.94,'Becomes director of the Paris Conservatoire'],[1836,.55,.9,'Completes his second Requiem for male voices'],[1842,.15,.86,'Dies in Paris at 81']
   ], [
     event(1789,'french-revolution','Lives and composes through revolutionary Paris'),
     peer(1805,'ludwig-van-beethoven','Beethoven praises him as the finest dramatic composer'),
